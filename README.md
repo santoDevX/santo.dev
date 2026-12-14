@@ -1,43 +1,38 @@
-# Astro Starter Kit: Minimal
+# santo.dev
+
+Site da santo.dev, fábrica de software de Salvador, BA. A página apresenta serviços, projetos, processo de trabalho, perguntas frequentes e contato.
+
+## Stack
+
+- Astro com renderização estática e React apenas nas ilhas interativas.
+- Tailwind CSS v4 e tokens CSS da marca.
+- Ark UI para componentes acessíveis no styleguide.
+- pnpm como único gerenciador de pacotes.
+
+## Desenvolvimento
+
+Requer Node.js 22.23.4 ou mais recente e pnpm 12.15.0.
 
 ```sh
-npm create astro@latest -- --template minimal
+corepack pnpm install
+corepack pnpm dev
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## Verificações
 
-## 🚀 Project Structure
-
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
+```sh
+corepack pnpm typecheck
+corepack pnpm test
+corepack pnpm build
+corepack pnpm lighthouse
 ```
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+O workflow do GitHub executa essas quatro verificações em cada push e pull request. O Lighthouse mede a home e `/styleguide/` em mobile, com meta de performance ≥95 e 100 em acessibilidade, boas práticas e SEO.
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+## Páginas
 
-Any static assets, like images, can be placed in the `public/` directory.
+- `/` — site institucional.
+- `/styleguide/` — cores, tipografia, espaçamento e amostra interativa de tema.
+- `/sitemap-index.xml` — sitemap gerado pelo Astro.
 
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+Os arquivos de fonte e suas licenças estão em `public/fonts/`. A imagem de EloSpark é importada por `astro:assets` e convertida em WebP durante o build.

@@ -13,11 +13,12 @@
     "astro": "astro",
     "typecheck": "astro check",
     "test": "vitest run",
-    "lighthouse": "lhci autorun"
+    "lighthouse": "lhci autorun --config=./.lighthouserc.json"
   },
   "dependencies": {
     "@ark-ui/react": "^5.40.3",
     "@astrojs/react": "^7.1.10",
+    "@astrojs/sitemap": "^3.7.8",
     "@tailwindcss/vite": "^4.3.5",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",

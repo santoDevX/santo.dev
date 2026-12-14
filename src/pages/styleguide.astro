@@ -1,0 +1,121 @@
+---
+import SiteLayout from "../layouts/SiteLayout.astro";
+import ThemeSwitch from "../components/ThemeSwitch";
+import "../styles/styleguide.css";
+
+const lightTokens = [
+	["Fundo", "--fundo", "#F3F3EF"],
+	["Cartão", "--cartao", "#FFFFFF"],
+	["Texto", "--texto", "#1B201D"],
+	["Apoio", "--apoio", "#53595A"],
+	["Linha", "--linha", "#D9DBD4"],
+	["Verde-mar", "--principal", "#0E5C4C"],
+	["Destaque", "--destaque", "#E2EBE6"],
+	["Terracota", "--acento", "#A8481F"],
+];
+
+const darkTokens = [
+	["Fundo", "--fundo", "#101513"],
+	["Cartão", "--cartao", "#161D1A"],
+	["Texto", "--texto", "#ECE7DC"],
+	["Apoio", "--apoio", "#A5ABA4"],
+	["Linha", "--linha", "#2C3531"],
+	["Verde-mar", "--principal", "#7FCBB3"],
+	["Destaque", "--destaque", "#18231F"],
+	["Terracota", "--acento", "#E28A5F"],
+];
+---
+
+<SiteLayout
+	title="Styleguide da santo.dev — identidade e interface"
+	description="Tokens de cor, tipografia, espaçamento e componentes usados no site da santo.dev."
+>
+	<main class="guide mx-auto w-full max-w-6xl px-5 py-10 sm:px-8 lg:py-16">
+		<a class="guide-back" href="/">← Voltar para santo.dev</a>
+		<header class="guide-header">
+			<p class="guide-kicker">Santo.dev / sistema visual</p>
+			<h1>Claro antes de bonito.</h1>
+			<p>Uma interface legível, calma e direta para pequenos negócios. Cada escolha ajuda a explicar o trabalho sem ruído.</p>
+		</header>
+
+		<section class="guide-section" aria-labelledby="guide-colors">
+			<div class="guide-section__head">
+				<div>
+					<p class="guide-kicker">01 / Cor</p>
+					<h2 id="guide-colors">Neutro, verde-mar e um toque de terracota</h2>
+				</div>
+				<ThemeSwitch client:load targetId="guide-preview" />
+			</div>
+
+			<div id="guide-preview" class="sx t-light guide-preview">
+				<div class="guide-token-grid grid grid-cols-2 gap-3 sm:grid-cols-4">
+					{lightTokens.map(([label, token, value]) => (
+						<div class="guide-token" style={`--swatch:${value}`}>
+							<span class="guide-swatch" aria-hidden="true"></span>
+							<strong>{label}</strong>
+							<code>{token}</code>
+							<small>{value}</small>
+						</div>
+					))}
+				</div>
+				<div class="guide-token-grid guide-tokens--dark grid grid-cols-2 gap-3 sm:grid-cols-4" aria-label="Tokens do tema escuro">
+					{darkTokens.map(([label, token, value]) => (
+						<div class="guide-token" style={`--swatch:${value}`}>
+							<span class="guide-swatch" aria-hidden="true"></span>
+							<strong>{label}</strong>
+							<code>{token}</code>
+							<small>{value}</small>
+						</div>
+					))}
+				</div>
+				<div class="guide-preview__sample">
+					<div>
+						<p class="guide-kicker">Prévia de componente</p>
+						<h3>Seu negócio merece ser encontrado.</h3>
+						<p>Texto de apoio usa contraste suave; ação principal usa o verde-mar.</p>
+					</div>
+					<a class="guide-button" href="/">Conhecer o site <span aria-hidden="true">↗</span></a>
+				</div>
+			</div>
+		</section>
+
+		<section class="guide-section" aria-labelledby="guide-type">
+			<p class="guide-kicker">02 / Tipografia</p>
+			<h2 id="guide-type">Duas famílias, nenhum enfeite</h2>
+			<div class="guide-type-grid grid gap-5 md:grid-cols-2">
+				<article class="guide-type-sample">
+					<span>Schibsted Grotesk / títulos</span>
+					<strong>Segurança vem de clareza.</strong>
+					<p>500–700 · títulos, chamadas e elementos de marca</p>
+				</article>
+				<article class="guide-type-sample guide-type-sample--body">
+					<span>Public Sans / texto</span>
+					<strong>Escrevemos como gente. Explicamos sem jargão.</strong>
+					<p>400–600 · parágrafos, botões e navegação</p>
+				</article>
+			</div>
+		</section>
+
+		<section class="guide-section" aria-labelledby="guide-space">
+			<p class="guide-kicker">03 / Composição</p>
+			<h2 id="guide-space">Bastante ar, poucas formas</h2>
+			<div class="guide-layout">
+				<div class="guide-space-bars" aria-label="Escala de espaçamento">
+					{["8 px", "16 px", "24 px", "40 px", "64 px", "96 px"].map((space, index) => (
+						<div><span style={`--bar:${(index + 1) * 16}px`}></span><code>{space}</code></div>
+					))}
+				</div>
+				<div class="guide-radii">
+					<div><span class="radius radius--small"></span><code>6 px · controle</code></div>
+					<div><span class="radius radius--medium"></span><code>12 px · cartão</code></div>
+					<div><span class="radius radius--large"></span><code>20 px · seção</code></div>
+				</div>
+			</div>
+		</section>
+
+		<footer class="guide-footer">
+			<span>© {new Date().getFullYear()} santo.dev</span>
+			<a href="/">Voltar à página inicial</a>
+		</footer>
+	</main>
+</SiteLayout>
