@@ -1,5 +1,6 @@
 {
-  "name": "electrical-earth",
+  "name": "santo-dev",
+  "packageManager": "pnpm@12.15.0",
   "type": "module",
   "version": "0.0.1",
   "engines": {
@@ -9,14 +10,26 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "typecheck": "astro check",
+    "test": "vitest run",
+    "lighthouse": "lhci autorun"
   },
   "dependencies": {
+    "@ark-ui/react": "^5.40.3",
     "@astrojs/react": "^7.1.10",
+    "@tailwindcss/vite": "^4.3.5",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "astro": "^7.5.1",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@lhci/cli": "^0.17.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
   }
 }
