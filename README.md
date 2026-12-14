@@ -29,6 +29,17 @@ corepack pnpm lighthouse
 
 O workflow do GitHub executa essas quatro verificações em cada push e pull request. O Lighthouse mede a home e `/styleguide/` em mobile, com meta de performance ≥95 e 100 em acessibilidade, boas práticas e SEO.
 
+## Cloudflare Workers
+
+O site é pré-renderizado pelo Astro. O Wrangler publica `dist/` como assets estáticos, sem adaptador Cloudflare.
+
+```sh
+corepack pnpm cf:dev
+corepack pnpm deploy
+```
+
+Para publicação contínua, conecte o repositório `santoDevX/santo.dev` em **Workers & Pages → Create application → Import a repository** no painel Cloudflare. Use a branch `main`, comando de build `pnpm build` e comando de deploy `pnpm dlx wrangler@latest deploy`. O nome do Worker deve ser `santo-dev`. A configuração em `wrangler.jsonc` associa o domínio personalizado `santo.dev` ao Worker. O primeiro deploy exige login/autorização Cloudflare e a zona `santo.dev` ativa na conta.
+
 ## Páginas
 
 - `/` — site institucional.

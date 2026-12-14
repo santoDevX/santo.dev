@@ -10,6 +10,8 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
+    "cf:dev": "pnpm run build && pnpm dlx wrangler@latest dev",
+    "deploy": "pnpm run build && pnpm dlx wrangler@latest deploy",
     "astro": "astro",
     "typecheck": "astro check",
     "test": "vitest run",

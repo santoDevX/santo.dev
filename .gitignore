@@ -12,6 +12,7 @@ dist/
 .vercel/
 .netlify/
 .output/
+.wrangler/
 coverage/
 .vite/
 
@@ -19,6 +20,7 @@ coverage/
 .env
 .env.*
 !.env.example
+.dev.vars*
 *.pem
 *.key
 

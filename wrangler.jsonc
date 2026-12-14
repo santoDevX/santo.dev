@@ -1,0 +1,15 @@
+{
+  "name": "santo-dev",
+  "compatibility_date": "2026-12-13",
+  "workers_dev": true,
+  "preview_urls": true,
+  "assets": {
+    "directory": "./dist"
+  },
+  "routes": [
+    {
+      "pattern": "santo.dev",
+      "custom_domain": true
+    }
+  ]
+}
