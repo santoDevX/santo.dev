@@ -1,0 +1,53 @@
+---
+import SiteLayout from "../layouts/SiteLayout.astro";
+import "../styles/marketing-pages.css";
+
+interface Props {
+	title: string;
+	description: string;
+	eyebrow: string;
+	heading: string;
+	intro: string;
+	schema?: Record<string, unknown> | Record<string, unknown>[];
+}
+
+const { title, description, eyebrow, heading, intro, schema } = Astro.props;
+---
+
+<SiteLayout title={title} description={description} schema={schema}>
+	<div class="marketing-page">
+		<a class="marketing-skip" href="#conteudo">Ir para o conteúdo</a>
+		<header class="marketing-header">
+			<a class="marketing-brand" href="/" aria-label="santo.dev, página inicial"><span class="brand-halo">s</span>anto<span class="brand-dot">.dev</span></a>
+			<nav aria-label="Navegação principal">
+				<a href="/criacao-de-sites/">Sites</a>
+				<a href="/visibilidade-no-google/">Visibilidade</a>
+				<a href="/sistemas-sob-medida/">Sistemas</a>
+				<a href="/#projetos">Projetos</a>
+			</nav>
+			<a class="marketing-contact" href="https://wa.me/5571982603478?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20santo.dev." target="_blank" rel="noopener noreferrer">Fale pelo WhatsApp <span aria-hidden="true">↗</span></a>
+		</header>
+		<main id="conteudo">
+			<section class="marketing-hero">
+				<div class="marketing-wrap">
+					<a class="marketing-back" href="/">← Página inicial</a>
+					<p class="marketing-eyebrow">{eyebrow}</p>
+					<h1>{heading}</h1>
+					<p class="marketing-intro">{intro}</p>
+					<div class="marketing-actions">
+						<a class="marketing-button" href="https://wa.me/5571982603478?text=Ol%C3%A1%21%20Quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener noreferrer">Conversar sobre um projeto <span aria-hidden="true">↗</span></a>
+						<a class="marketing-text-link" href="/#projetos">Ver projetos</a>
+					</div>
+				</div>
+			</section>
+			<div class="marketing-wrap marketing-content"><slot /></div>
+		</main>
+		<footer class="marketing-footer">
+			<div class="marketing-wrap">
+				<a class="marketing-brand" href="/"><span class="brand-halo">s</span>anto<span class="brand-dot">.dev</span></a>
+				<p>Salvador, BA · Atendimento remoto em todo o Brasil</p>
+				<a href="mailto:contato@santo.dev">contato@santo.dev</a>
+			</div>
+		</footer>
+	</div>
+</SiteLayout>

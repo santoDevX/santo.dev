@@ -1,0 +1,30 @@
+# santo.dev
+
+> Sites e sistemas sob medida para pequenos negócios. A santo.dev é uma fábrica de software de Salvador, Bahia, com atendimento remoto em todo o Brasil.
+
+## Sobre
+
+A santo.dev desenvolve sites institucionais, landing pages e sistemas web personalizados. Também organiza conteúdo e estrutura de sites para facilitar a compreensão por pessoas, mecanismos de busca e ferramentas de resposta baseadas em inteligência artificial. Não promete posições em mecanismos de busca nem citações por IA.
+
+## Serviços
+
+- [Criação de sites e landing pages](https://santo.dev.br/criacao-de-sites/): apresentação do negócio, serviços, informações e formas de contato. Para sites e landing pages, o desenvolvimento não é cobrado à parte; há uma mensalidade de suporte definida na proposta.
+- [Visibilidade no Google, SEO, AEO e GEO](https://santo.dev.br/visibilidade-no-google/): organização de conteúdo e estrutura técnica para ajudar a explicar o que a empresa oferece.
+- [Sistemas sob medida](https://santo.dev.br/sistemas-sob-medida/): software para organizar processos, pedidos, clientes, estoque e outras rotinas, conforme o escopo acordado.
+
+## Projetos
+
+- [EloSpark](https://santo.dev.br/projetos/elospark/): sistema web em construção para controle de produtos, movimentações de estoque, locais de armazenamento e prazos de garantia no setor de baterias. [Site do projeto](https://elospark.com.br/).
+- [SantoPet](https://santo.dev.br/projetos/santopet/): modelo de demonstração em construção para apresentar serviços, fotos, horários, localização e contato de um pet shop. Não é um case de cliente publicado.
+
+## Contato
+
+- E-mail: contato@santo.dev
+- Telefone e WhatsApp: +55 71 98260-3478
+- Localização: Salvador, BA, Brasil; atendimento remoto em todo o Brasil.
+- Instagram: [@santo.dev](https://www.instagram.com/santo.dev/)
+
+## Páginas
+
+- [Página inicial](https://santo.dev.br/)
+- [Projetos](https://santo.dev.br/#projetos)

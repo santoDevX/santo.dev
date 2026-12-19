@@ -4,10 +4,34 @@ import "../styles/global.css";
 interface Props {
 	title: string;
 	description: string;
+	schema?: Record<string, unknown> | Record<string, unknown>[];
+	noindex?: boolean;
 }
 
-const { title, description } = Astro.props;
+const { title, description, schema, noindex = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, "https://santo.dev.br");
+const socialImage = new URL("/og/santo-dev-1200x630.png", "https://santo.dev.br");
+const squareSocialImage = new URL("/og/santo-dev-1080x1080.png", "https://santo.dev.br");
+const structuredData = [
+	{
+		"@context": "https://schema.org",
+		"@type": "Organization",
+		name: "santo.dev",
+	url: "https://santo.dev.br/",
+		email: "contato@santo.dev",
+		telephone: "+55-71-98260-3478",
+		areaServed: { "@type": "Country", name: "Brasil" },
+		sameAs: ["https://www.instagram.com/santo.dev/"],
+	},
+	{
+		"@context": "https://schema.org",
+		"@type": "WebSite",
+		name: "santo.dev",
+		url: "https://santo.dev.br/",
+		inLanguage: "pt-BR",
+	},
+	...(Array.isArray(schema) ? schema : schema ? [schema] : []),
+];
 ---
 
 <!doctype html>
@@ -17,6 +41,7 @@ const canonical = new URL(Astro.url.pathname, "https://santo.dev.br");
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<meta name="generator" content={Astro.generator} />
 		<meta name="description" content={description} />
+		{noindex && <meta name="robots" content="noindex, follow" />}
 		<meta name="theme-color" content="#f3f3ef" />
 		<link rel="canonical" href={canonical} />
 		<link rel="sitemap" href="/sitemap-index.xml" />
@@ -30,7 +55,17 @@ const canonical = new URL(Astro.url.pathname, "https://santo.dev.br");
 		<meta property="og:title" content={title} />
 		<meta property="og:description" content={description} />
 		<meta property="og:url" content={canonical} />
-		<meta name="twitter:card" content="summary" />
+		<meta property="og:image" content={socialImage} />
+		<meta property="og:image:width" content="1200" />
+		<meta property="og:image:height" content="630" />
+		<meta property="og:image:alt" content="santo.dev — sites e sistemas para pequenos negócios" />
+		<meta property="og:image" content={squareSocialImage} />
+		<meta property="og:image:width" content="1080" />
+		<meta property="og:image:height" content="1080" />
+		<meta property="og:image:alt" content="santo.dev — sites e sistemas para pequenos negócios, formato quadrado" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:image" content={socialImage} />
+		<script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
 		<title>{title}</title>
 	</head>
 	<body>

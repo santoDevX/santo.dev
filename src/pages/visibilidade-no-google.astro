@@ -1,0 +1,40 @@
+---
+import MarketingPage from "../components/MarketingPage.astro";
+
+const canonical = "https://santo.dev.br/visibilidade-no-google/";
+const faqs = [
+	{ question: "O que significa preparar um site para SEO?", answer: "SEO reúne práticas que ajudam mecanismos de busca a entender o conteúdo de um site e a apresentá-lo em resultados relevantes. Isso inclui conteúdo útil, estrutura clara, páginas acessíveis e informações técnicas corretas." },
+	{ question: "O que é AEO ou GEO?", answer: "AEO e GEO são termos usados para falar sobre conteúdo que pode ser compreendido e citado por mecanismos de resposta e ferramentas de inteligência artificial. Não existe uma configuração que garanta citações ou posições." },
+	{ question: "A santo.dev garante aparecer no Google ou em respostas de IA?", answer: "Não. A posição nos resultados e a inclusão em respostas dependem de sistemas externos e não podem ser garantidas. O trabalho é melhorar a clareza, a acessibilidade técnica e a qualidade das informações do negócio." },
+];
+const schema = [
+	{ "@context": "https://schema.org", "@type": "Service", name: "Visibilidade orgânica em mecanismos de busca", serviceType: "Otimização para mecanismos de busca e organização de conteúdo", provider: { "@type": "Organization", name: "santo.dev", url: "https://santo.dev.br/" }, areaServed: { "@type": "Country", name: "Brasil" }, url: canonical, description: "Apoio para organizar conteúdo e estrutura técnica de sites de pequenos negócios para facilitar sua compreensão por mecanismos de busca e ferramentas de resposta." },
+	{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.map(({ question, answer }) => ({ "@type": "Question", name: question, acceptedAnswer: { "@type": "Answer", text: answer } })) },
+];
+---
+
+<MarketingPage title="SEO, AEO e GEO para pequenos negócios | santo.dev" description="Organize as informações do seu negócio para que clientes, mecanismos de busca e ferramentas de IA entendam seus serviços e formas de contato." eyebrow="SEO · AEO · GEO" heading="Informações claras ajudam seu negócio a ser compreendido e encontrado." intro="Organizamos a apresentação do negócio no site para que pessoas e sistemas consigam entender o que você oferece, onde atende e como entrar em contato. Nenhum serviço pode garantir posição no Google ou citações por inteligência artificial." schema={schema}>
+	<section class="marketing-section">
+		<h2>Uma base clara para descoberta</h2>
+		<p>SEO, AEO e GEO não substituem um bom serviço nem prometem posições. O trabalho começa com informações úteis, uma estrutura fácil de navegar e conteúdo que responda às dúvidas reais dos clientes.</p>
+		<div class="marketing-grid">
+			<article class="marketing-card"><h3>SEO</h3><p>Ajuda mecanismos de busca a entender as páginas, os serviços e os assuntos tratados no site.</p></article>
+			<article class="marketing-card"><h3>AEO</h3><p>Organiza respostas diretas para perguntas que as pessoas fazem em mecanismos de busca e assistentes.</p></article>
+			<article class="marketing-card"><h3>GEO</h3><p>Usa conteúdo claro e verificável para facilitar a interpretação por ferramentas generativas, sem prometer inclusão em respostas.</p></article>
+			<article class="marketing-card"><h3>Informações consistentes</h3><p>Serviços, localização, horários e contatos devem estar claros e coerentes nas páginas do negócio.</p></article>
+		</div>
+	</section>
+	<section class="marketing-section">
+		<h2>O que podemos revisar com você</h2>
+		<ul class="marketing-list">
+			<li>Se as páginas explicam de forma específica o que a empresa oferece e para quem.</li>
+			<li>Se títulos, descrições e links ajudam visitantes e mecanismos a navegar pelo conteúdo.</li>
+			<li>Se as informações de contato e atendimento estão visíveis e consistentes.</li>
+			<li>Se a estrutura técnica básica permite rastreamento e indexação do site.</li>
+		</ul>
+	</section>
+	<section class="marketing-section" aria-labelledby="faq-visibilidade">
+		<h2 id="faq-visibilidade">Perguntas sobre SEO, AEO e GEO</h2>
+		<div class="marketing-faq">{faqs.map((faq) => <details><summary>{faq.question}</summary><p>{faq.answer}</p></details>)}</div>
+	</section>
+</MarketingPage>

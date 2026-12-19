@@ -4,6 +4,11 @@
       "startServerCommand": "pnpm preview --host 127.0.0.1",
       "url": [
         "http://127.0.0.1:4321/",
+        "http://127.0.0.1:4321/criacao-de-sites/",
+        "http://127.0.0.1:4321/visibilidade-no-google/",
+        "http://127.0.0.1:4321/sistemas-sob-medida/",
+        "http://127.0.0.1:4321/projetos/elospark/",
+        "http://127.0.0.1:4321/projetos/santopet/",
         "http://127.0.0.1:4321/styleguide/"
       ],
       "numberOfRuns": 3,

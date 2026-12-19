@@ -1,0 +1,39 @@
+---
+import MarketingPage from "../components/MarketingPage.astro";
+
+const canonical = "https://santo.dev.br/sistemas-sob-medida/";
+const faqs = [
+	{ question: "Que tipo de processo pode virar um sistema?", answer: "Processos que hoje dependem de planilhas, cadernos ou informações espalhadas podem ser avaliados. O escopo depende da rotina e das necessidades do negócio." },
+	{ question: "Quanto custa um sistema sob medida?", answer: "O desenvolvimento é cobrado conforme a proposta. O valor e o prazo são definidos depois de entender o escopo do sistema." },
+	{ question: "Quanto tempo leva para desenvolver?", answer: "O prazo depende do tamanho e das funcionalidades do sistema. O cronograma fica definido na proposta." },
+	{ question: "Como começa o projeto?", answer: "Começa com uma conversa sobre o processo atual, as dificuldades e o que precisa ficar mais simples. A partir disso, é preparada uma proposta com escopo, prazo e valor." },
+];
+const schema = [
+	{ "@context": "https://schema.org", "@type": "Service", name: "Desenvolvimento de sistemas sob medida", serviceType: "Desenvolvimento de software personalizado", provider: { "@type": "Organization", name: "santo.dev", url: "https://santo.dev.br/" }, areaServed: { "@type": "Country", name: "Brasil" }, url: canonical, description: "Sistemas personalizados para organizar processos, pedidos, clientes, estoque e outras rotinas de pequenos negócios." },
+	{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.map(({ question, answer }) => ({ "@type": "Question", name: question, acceptedAnswer: { "@type": "Answer", text: answer } })) },
+];
+---
+
+<MarketingPage title="Sistemas sob medida para pequenos negócios | santo.dev" description="Sistemas web personalizados para organizar pedidos, clientes, estoque e rotinas que hoje dependem de planilhas e tarefas manuais." eyebrow="Sistemas sob medida" heading="Um sistema desenhado para a rotina real do seu negócio." intro="Quando informações e tarefas se espalham por planilhas, conversas e anotações, um sistema sob medida pode reunir o processo em um só lugar. O escopo começa pela rotina da empresa e é definido em proposta." schema={schema}>
+	<section class="marketing-section">
+		<h2>Desenvolvimento começa entendendo o processo</h2>
+		<p>Antes de definir telas e funcionalidades, entendemos o que a equipe faz hoje, onde as informações ficam e quais tarefas consomem mais tempo. O sistema é planejado para responder a essas necessidades, sem presumir que todos os negócios funcionam igual.</p>
+		<div class="marketing-grid">
+			<article class="marketing-card"><h3>Operação organizada</h3><p>Reunir dados e etapas importantes em um fluxo que faça sentido para quem usa o sistema.</p></article>
+			<article class="marketing-card"><h3>Recursos definidos por escopo</h3><p>Pedidos, cadastro de clientes, estoque e outros recursos entram conforme a necessidade discutida e aprovada.</p></article>
+		</div>
+	</section>
+	<section class="marketing-section">
+		<h2>Etapas do projeto</h2>
+		<ul class="marketing-list">
+			<li>Mapear como a rotina funciona hoje e que problema precisa ser resolvido.</li>
+			<li>Definir funcionalidades, escopo, prazo e investimento em uma proposta.</li>
+			<li>Desenvolver e apresentar o sistema para validação e ajustes combinados.</li>
+			<li>Entregar o projeto e combinar o suporte necessário.</li>
+		</ul>
+	</section>
+	<section class="marketing-section" aria-labelledby="faq-sistemas">
+		<h2 id="faq-sistemas">Perguntas sobre sistemas sob medida</h2>
+		<div class="marketing-faq">{faqs.map((faq) => <details><summary>{faq.question}</summary><p>{faq.answer}</p></details>)}</div>
+	</section>
+</MarketingPage>

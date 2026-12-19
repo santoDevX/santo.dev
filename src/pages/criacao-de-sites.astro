@@ -1,0 +1,41 @@
+---
+import MarketingPage from "../components/MarketingPage.astro";
+
+const canonical = "https://santo.dev.br/criacao-de-sites/";
+const faqs = [
+	{ question: "Quanto custa criar um site?", answer: "Para sites institucionais e landing pages, não há cobrança pelo desenvolvimento. O cliente paga uma mensalidade de suporte, definida conforme o negócio e apresentada em proposta depois de uma conversa inicial." },
+	{ question: "Qual é o prazo para o site ficar pronto?", answer: "Uma landing page feita a partir de um modelo da santo.dev fica pronta em até 5 dias úteis após o recebimento de fotos e textos. Um site criado do zero pode levar até 4 semanas." },
+	{ question: "Preciso pagar para começar?", answer: "Para site institucional e landing page, não. O modelo de suporte e seus valores são explicados na proposta." },
+	{ question: "Posso cancelar o suporte?", answer: "Sim. O serviço não tem fidelidade e pode ser cancelado sem multa. O domínio continua sendo do cliente; o contrato explica as opções para o código do site." },
+];
+const schema = [
+	{ "@context": "https://schema.org", "@type": "Service", name: "Criação de sites e landing pages", serviceType: "Desenvolvimento de sites", provider: { "@type": "Organization", name: "santo.dev", url: "https://santo.dev.br/" }, areaServed: { "@type": "Country", name: "Brasil" }, url: canonical, description: "Criação de sites institucionais e landing pages com suporte contínuo para pequenos negócios." },
+	{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.map(({ question, answer }) => ({ "@type": "Question", name: question, acceptedAnswer: { "@type": "Answer", text: answer } })) },
+];
+---
+
+<MarketingPage title="Criação de sites e landing pages para pequenos negócios | santo.dev" description="Sites institucionais e landing pages para pequenos negócios, com suporte contínuo, sem cobrança de desenvolvimento e sem fidelidade." eyebrow="Sites e landing pages" heading="Um site claro para apresentar seu negócio e facilitar o contato." intro="Criamos sites institucionais e landing pages para pequenos negócios. O conteúdo apresenta o que você faz, ajuda clientes a encontrar informações e mostra como entrar em contato." schema={schema}>
+	<section class="marketing-section">
+		<h2>O que entra em um projeto de site</h2>
+		<p>O escopo parte das necessidades do negócio e fica descrito na proposta. A estrutura ajuda o visitante a entender os serviços, conhecer a empresa e iniciar uma conversa.</p>
+		<div class="marketing-grid">
+			<article class="marketing-card"><h3>Site institucional</h3><p>Uma apresentação organizada da empresa, seus serviços, informações importantes e formas de contato.</p></article>
+			<article class="marketing-card"><h3>Landing page</h3><p>Uma página focada em um serviço ou oferta, com informações objetivas e um caminho simples para falar com a empresa.</p></article>
+			<article class="marketing-card"><h3>Apresentação responsiva</h3><p>O conteúdo é organizado para que clientes possam consultar o site em celulares e computadores.</p></article>
+			<article class="marketing-card"><h3>Suporte contínuo</h3><p>O modelo de site inclui uma mensalidade de suporte. O valor varia conforme o projeto e aparece na proposta.</p></article>
+		</div>
+	</section>
+	<section class="marketing-section">
+		<h2>Como funciona o processo</h2>
+		<ul class="marketing-list">
+			<li>Começamos com uma conversa para entender o negócio e o objetivo do site.</li>
+			<li>Apresentamos estrutura, escopo e condições em uma proposta.</li>
+			<li>Desenvolvemos o site, apresentamos para avaliação e fazemos os ajustes combinados.</li>
+			<li>Para landing pages feitas a partir de um modelo, o prazo é de até 5 dias úteis depois de receber fotos e textos. Sites criados do zero podem levar até 4 semanas.</li>
+		</ul>
+	</section>
+	<section class="marketing-section" aria-labelledby="faq-sites">
+		<h2 id="faq-sites">Perguntas sobre criação de sites</h2>
+		<div class="marketing-faq">{faqs.map((faq) => <details><summary>{faq.question}</summary><p>{faq.answer}</p></details>)}</div>
+	</section>
+</MarketingPage>

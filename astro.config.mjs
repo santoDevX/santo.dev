@@ -10,7 +10,10 @@ import sitemap from '@astrojs/sitemap';
 // https://astro.build/config
 export default defineConfig({
   site: 'https://santo.dev.br',
-  integrations: [react(), sitemap()],
+  integrations: [
+    react(),
+    sitemap({ filter: (page) => page !== 'https://santo.dev.br/styleguide/' })
+  ],
 
   vite: {
     plugins: [tailwindcss()]

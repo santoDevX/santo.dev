@@ -40,6 +40,14 @@ html:has(#topo.t-light),body:has(#topo.t-light){background:#F3F3EF}
 .skip{position:absolute;left:-9999px}
 .skip:focus{left:16px;top:12px;z-index:20;background:var(--cartao);padding:8px 12px}
 .sec{padding:112px 0}
+.servicos-detalhe{padding:96px 0;background:var(--fundo);color:var(--texto)}
+.servicos-detalhe h2{font:600 clamp(30px,4vw,42px)/1.1 "Schibsted Grotesk",sans-serif;letter-spacing:-.03em;margin:0 0 28px}
+.servicos-detalhe__links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.servicos-detalhe__links a{position:relative;display:flex;min-height:150px;flex-direction:column;justify-content:space-between;gap:20px;padding:24px;border:1px solid var(--linha);border-radius:8px;background:var(--cartao);text-decoration:none;transition:border-color .18s ease,transform .18s ease}
+.servicos-detalhe__links a:hover{border-color:var(--principal);transform:translateY(-2px)}
+.servicos-detalhe__links strong{max-width:18ch;font:600 21px/1.25 "Schibsted Grotesk",sans-serif}
+.servicos-detalhe__links span{color:var(--apoio);font-size:15px;line-height:1.5}
+.servicos-detalhe__links b{position:absolute;right:20px;top:20px;color:var(--principal);font-size:20px}
 .cab{display:grid;grid-template-columns:5fr 6fr;gap:72px;align-items:end;margin-bottom:56px}
 .cab .lead{font-size:18px}
 .cab--pilha{display:block;max-width:760px}
@@ -243,6 +251,9 @@ html:has(#topo.t-light),body:has(#topo.t-light){background:#F3F3EF}
 .lg__s{display:block;font:600 0.3em/1 "Schibsted Grotesk", "Helvetica Neue", Arial, sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--apoio);margin-top:0.55em}
 
 @media (max-width:960px){
+.servicos-detalhe{padding:72px 0}
+.servicos-detalhe__links{grid-template-columns:1fr}
+.servicos-detalhe__links a{min-height:120px}
  .hero .wrap,.cab,.faq,.cta{grid-template-columns:1fr;gap:40px}
  .cab{gap:20px}
  .serv{grid-template-columns:1fr}
