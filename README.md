@@ -38,7 +38,7 @@ corepack pnpm cf:dev
 corepack pnpm deploy
 ```
 
-Para publicação contínua, conecte o repositório `santoDevX/santo.dev` em **Workers & Pages → Create application → Import a repository** no painel Cloudflare. Use a branch `main`, comando de build `pnpm build` e comando de deploy `pnpm dlx wrangler@latest deploy`. O nome do Worker deve ser `santo-dev`. A configuração em `wrangler.jsonc` associa o domínio personalizado `santo.dev` ao Worker. O primeiro deploy exige login/autorização Cloudflare e a zona `santo.dev` ativa na conta.
+Para publicação contínua, conecte o repositório `santoDevX/santo.dev` em **Workers & Pages → Create application → Import a repository** no painel Cloudflare. Use a branch `main`, comando de build `pnpm build` e comando de deploy `pnpm dlx wrangler@latest deploy`. O nome do Worker deve ser `santo-dev`. A configuração em `wrangler.jsonc` associa o domínio personalizado `santo.dev.br` ao Worker. O deploy exige a zona `santo.dev.br` ativa na conta.
 
 ## Páginas
 

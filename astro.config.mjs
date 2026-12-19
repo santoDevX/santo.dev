@@ -9,7 +9,7 @@ import sitemap from '@astrojs/sitemap';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://santo.dev',
+  site: 'https://santo.dev.br',
   integrations: [react(), sitemap()],
 
   vite: {

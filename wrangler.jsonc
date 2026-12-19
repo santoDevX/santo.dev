@@ -8,7 +8,7 @@
   },
   "routes": [
     {
-      "pattern": "santo.dev",
+      "pattern": "santo.dev.br",
       "custom_domain": true
     }
   ]
