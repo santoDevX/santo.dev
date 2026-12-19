@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://santo.dev/sitemap-index.xml
+Sitemap: https://santo.dev.br/sitemap-index.xml
