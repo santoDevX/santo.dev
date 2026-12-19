@@ -1,12 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<style>
+@font-face { font-family: 'Schibsted Grotesk'; src: url('../fonts/schibsted-grotesk.woff2') format('woff2'); font-weight: 500 700; }
+@font-face { font-family: 'Public Sans'; src: url('../fonts/public-sans.woff2') format('woff2'); font-weight: 400 600; }
+</style>
 <rect width="100%" height="100%" fill="#F3F3EF"/>
 <rect x="52" y="52" width="72" height="8" rx="4" fill="#0E5C4C"/>
-<text x="52" y="150" font-family="Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-3" fill="#1B201D">santo<tspan fill="#53595A">.dev</tspan></text>
-<ellipse cx="72" cy="137" rx="22" ry="10" transform="rotate(-12 72 137)" fill="none" stroke="#A8481F" stroke-width="6"/>
-<text x="56" y="245" font-family="Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="4" fill="#0E5C4C">SITES  ·  SISTEMAS  ·  SALVADOR, BA</text>
-<text x="52" y="320" font-family="Arial, sans-serif" font-size="66" font-weight="700" letter-spacing="-3" fill="#1B201D">Seu negócio merece</text>
-<text x="52" y="394" font-family="Arial, sans-serif" font-size="66" font-weight="700" letter-spacing="-3" fill="#0E5C4C">ser encontrado.</text>
-<text x="56" y="455" font-family="Arial, sans-serif" font-size="26" fill="#53595A">Sites e sistemas sob medida para pequenos negócios.</text>
+<text x="52" y="150" font-family="Schibsted Grotesk, sans-serif" font-size="48" font-weight="600" letter-spacing="-1.44" fill="#1B201D">santo<tspan fill="#53595A">.dev</tspan></text>
+<ellipse cx="65" cy="107" rx="16" ry="5.3" fill="none" stroke="#A8481F" stroke-width="2.7"/>
+<text x="56" y="245" font-family="Public Sans, sans-serif" font-size="22" font-weight="700" letter-spacing="4" fill="#0E5C4C">SITES  ·  SISTEMAS  ·  SALVADOR, BA</text>
+<text x="52" y="320" font-family="Schibsted Grotesk, sans-serif" font-size="66" font-weight="600" letter-spacing="-2" fill="#1B201D">Seu negócio merece</text>
+<text x="52" y="394" font-family="Schibsted Grotesk, sans-serif" font-size="66" font-weight="600" letter-spacing="-2" fill="#0E5C4C">ser encontrado.</text>
+<text x="56" y="455" font-family="Public Sans, sans-serif" font-size="26" fill="#53595A">Sites e sistemas sob medida para pequenos negócios.</text>
 <path d="M52 564 H1148" stroke="#D9DBD4" stroke-width="2"/>
-<text x="56" y="600" font-family="Arial, sans-serif" font-size="18" fill="#53595A">santo.dev.br</text>
+<text x="56" y="600" font-family="Public Sans, sans-serif" font-size="18" fill="#53595A">santo.dev.br</text>
 </svg>
