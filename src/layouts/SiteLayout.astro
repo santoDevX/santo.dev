@@ -10,8 +10,8 @@ interface Props {
 
 const { title, description, schema, noindex = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, "https://santo.dev.br");
-const socialImage = new URL("/og/santo-dev-1200x630.png", "https://santo.dev.br");
-const squareSocialImage = new URL("/og/santo-dev-1080x1080.png", "https://santo.dev.br");
+const socialImage = new URL("/og/santo-dev-1200x630.png?v=2", "https://santo.dev.br");
+const squareSocialImage = new URL("/og/santo-dev-1080x1080.png?v=2", "https://santo.dev.br");
 const structuredData = [
 	{
 		"@context": "https://schema.org",
