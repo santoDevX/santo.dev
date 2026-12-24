@@ -2,24 +2,62 @@
 import MarketingPage from "../../components/MarketingPage.astro";
 import { whatsappUrl } from "../../data/site";
 
-const schema = { "@context": "https://schema.org", "@type": "CreativeWork", name: "SantoPet — modelo de site institucional", creator: { "@type": "Organization", name: "santo.dev", url: "https://santo.dev.br/" }, description: "Modelo de site institucional em construção, pensado para apresentar serviços, fotos, horários, localização e agendamento por WhatsApp para um pet shop.", url: "https://santo.dev.br/projetos/santopet/" };
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  name: "SantoPet — modelo de site institucional",
+  creator: {
+    "@type": "Organization",
+    name: "santo.dev",
+    url: "https://santo.dev.br/",
+  },
+  description:
+    "Modelo de site institucional em construção, pensado para apresentar serviços, fotos, horários, localização e agendamento por WhatsApp para um pet shop.",
+  url: "https://santo.dev.br/projetos/santopet/",
+};
 ---
 
-<MarketingPage title="SantoPet — modelo de site para pet shops | santo.dev" description="Modelo de site institucional em construção para pet shops, com áreas para serviços, fotos, horários, localização e contato pelo WhatsApp." eyebrow="Projeto · Modelo de site" heading="SantoPet: um modelo de site para pet shops." intro="O SantoPet é um modelo de site institucional em construção. A proposta é mostrar como um pet shop pode apresentar serviços e informações úteis em uma página fácil de consultar." schema={schema}>
-	<span class="marketing-status">Modelo em construção</span>
-	<section class="marketing-section">
-		<h2>O que o modelo foi pensado para apresentar</h2>
-		<ul class="marketing-list">
-			<li>Serviços oferecidos pelo pet shop.</li>
-			<li>Fotos e informações sobre o negócio.</li>
-			<li>Horários e localização.</li>
-			<li>Um caminho de contato e agendamento pelo WhatsApp.</li>
-		</ul>
-		<p>Este é um modelo de demonstração, não um case de cliente nem um projeto publicado. A página final ainda está em construção.</p>
-	</section>
-	<section class="marketing-section">
-		<h2>Quer conversar sobre um site para o seu negócio?</h2>
-		<p>Conheça o serviço de <a class="marketing-text-link" href="/criacao-de-sites/">criação de sites e landing pages</a> ou fale com a santo.dev.</p>
-		<div class="marketing-actions"><a class="marketing-button" href={whatsappUrl("Olá! Quero conversar sobre um site para o meu negócio.")} target="_blank" rel="noopener noreferrer">Conversar pelo WhatsApp <span aria-hidden="true">↗</span></a></div>
-	</section>
+<MarketingPage
+  title="SantoPet — modelo de site para pet shops | santo.dev"
+  description="Modelo de site institucional em construção para pet shops, com áreas para serviços, fotos, horários, localização e contato pelo WhatsApp."
+  eyebrow="Projeto · Modelo de site"
+  heading="SantoPet: um modelo de site para pet shops."
+  intro="O SantoPet é um modelo de site institucional em construção. A proposta é mostrar como um pet shop pode apresentar serviços e informações úteis em uma página fácil de consultar."
+  schema={schema}
+>
+  <span class="marketing-status">Modelo em construção</span>
+  <section class="marketing-section">
+    <h2>O que o modelo foi pensado para apresentar</h2>
+    <ul class="marketing-list">
+      <li>Serviços oferecidos pelo pet shop.</li>
+      <li>Fotos e informações sobre o negócio.</li>
+      <li>Horários e localização.</li>
+      <li>Um caminho de contato e agendamento pelo WhatsApp.</li>
+    </ul>
+    <p>
+      Este é um modelo de demonstração, não um case de cliente nem um projeto
+      publicado. A página final ainda está em construção.
+    </p>
+  </section>
+  <section class="marketing-section">
+    <h2>Quer conversar sobre um site para o seu negócio?</h2>
+    <p>
+      Conheça o serviço de{" "}
+      <a class="marketing-text-link" href="/criacao-de-sites/"
+        >criação de sites e landing pages</a
+      >{" "}
+      ou fale com a santo.dev.
+    </p>
+    <div class="marketing-actions">
+      <a
+        class="marketing-button"
+        href={whatsappUrl(
+          "Olá! Quero conversar sobre um site para o meu negócio.",
+        )}
+        target="_blank"
+        rel="noopener noreferrer"
+        >Conversar pelo WhatsApp <span aria-hidden="true">↗</span></a
+      >
+    </div>
+  </section>
 </MarketingPage>

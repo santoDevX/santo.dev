@@ -1,26 +1,65 @@
 ---
 import { Image } from "astro:assets";
-import MarketingPage from "../../components/MarketingPage.astro";
 import elosparkImage from "../../assets/elospark-dashboard.png";
+import MarketingPage from "../../components/MarketingPage.astro";
 
-const schema = { "@context": "https://schema.org", "@type": "CreativeWork", name: "EloSpark", description: "Projeto de sistema web de gestão de estoque em construção para empresas do setor de baterias, com acompanhamento de produtos, entradas e saídas, locais de armazenamento e prazos de garantia.", url: "https://santo.dev.br/projetos/elospark/", creator: { "@type": "Organization", name: "santo.dev", url: "https://santo.dev.br/" }, sameAs: "https://elospark.com.br/" };
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  name: "EloSpark",
+  description:
+    "Projeto de sistema web de gestão de estoque em construção para empresas do setor de baterias, com acompanhamento de produtos, entradas e saídas, locais de armazenamento e prazos de garantia.",
+  url: "https://santo.dev.br/projetos/elospark/",
+  creator: {
+    "@type": "Organization",
+    name: "santo.dev",
+    url: "https://santo.dev.br/",
+  },
+  sameAs: "https://elospark.com.br/",
+};
 ---
 
-<MarketingPage title="EloSpark — projeto de sistema web para estoque | santo.dev" description="Conheça o EloSpark, sistema web em construção para empresas do setor de baterias organizarem estoque, movimentações, armazenamento e garantias." eyebrow="Projeto · Sistema web" heading="EloSpark: gestão de estoque para empresas de baterias." intro="O EloSpark é um sistema web em construção para organizar produtos, movimentações de estoque, locais de armazenamento e prazos de garantia em um só lugar." schema={schema}>
-	<span class="marketing-status">Em construção</span>
-	<Image class="marketing-project-image" src={elosparkImage} alt="Imagem de apresentação do painel do EloSpark em notebook e celular" format="webp" quality={78} />
-	<section class="marketing-section">
-		<h2>O que o sistema reúne</h2>
-		<ul class="marketing-list">
-			<li>Cadastro e acompanhamento de produtos.</li>
-			<li>Controle de entradas e saídas de estoque.</li>
-			<li>Organização por diferentes locais de armazenamento.</li>
-			<li>Acompanhamento de prazos de garantia.</li>
-		</ul>
-		<p>O projeto está em desenvolvimento. Por isso, esta página descreve a proposta e os recursos previstos, sem apresentar resultados ou métricas de uso.</p>
-	</section>
-	<section class="marketing-section">
-		<h2>Visite o projeto</h2>
-		<p>O endereço do EloSpark é <a class="marketing-text-link" href="https://elospark.com.br/" target="_blank" rel="noopener noreferrer">elospark.com.br</a>.</p>
-	</section>
+<MarketingPage
+  title="EloSpark — projeto de sistema web para estoque | santo.dev"
+  description="Conheça o EloSpark, sistema web em construção para empresas do setor de baterias organizarem estoque, movimentações, armazenamento e garantias."
+  eyebrow="Projeto · Sistema web"
+  heading="EloSpark: gestão de estoque para empresas de baterias."
+  intro="O EloSpark é um sistema web em construção para organizar produtos, movimentações de estoque, locais de armazenamento e prazos de garantia em um só lugar."
+  schema={schema}
+>
+  <span class="marketing-status">Em construção</span>
+  <Image
+    class="marketing-project-image"
+    src={elosparkImage}
+    alt="Imagem de apresentação do painel do EloSpark em notebook e celular"
+    format="webp"
+    quality={78}
+  />
+  <section class="marketing-section">
+    <h2>O que o sistema reúne</h2>
+    <ul class="marketing-list">
+      <li>Cadastro e acompanhamento de produtos.</li>
+      <li>Controle de entradas e saídas de estoque.</li>
+      <li>Organização por diferentes locais de armazenamento.</li>
+      <li>Acompanhamento de prazos de garantia.</li>
+    </ul>
+    <p>
+      O projeto está em desenvolvimento. Por isso, esta página descreve a
+      proposta e os recursos previstos, sem apresentar resultados ou métricas de
+      uso.
+    </p>
+  </section>
+  <section class="marketing-section">
+    <h2>Visite o projeto</h2>
+    <p>
+      O endereço do EloSpark é{" "}
+      <a
+        class="marketing-text-link"
+        href="https://elospark.com.br/"
+        target="_blank"
+        rel="noopener noreferrer"
+        >elospark.com.br</a
+      >.
+    </p>
+  </section>
 </MarketingPage>

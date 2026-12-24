@@ -1,33 +1,35 @@
 ---
 interface Props {
-	targetId: string;
+  targetId: string;
 }
 
 const { targetId } = Astro.props;
 ---
 
 <label class="guide-switch">
-	<input
-		class="guide-switch__input"
-		type="checkbox"
-		role="switch"
-		data-theme-switch-target={targetId}
-		aria-label="Ativar tema escuro na amostra"
-	/>
-	<span class="guide-switch__track"><span class="guide-switch__thumb"></span></span>
-	<span class="guide-switch__label">Tema escuro</span>
+  <input
+    class="guide-switch__input"
+    type="checkbox"
+    role="switch"
+    data-theme-switch-target={targetId}
+    aria-label="Ativar tema escuro na amostra"
+  >
+  <span class="guide-switch__track"
+    ><span class="guide-switch__thumb"></span></span
+  >
+  <span class="guide-switch__label">Tema escuro</span>
 </label>
 
 <script>
-	document
-		.querySelectorAll<HTMLInputElement>("[data-theme-switch-target]")
-		.forEach((input) => {
-			input.addEventListener("change", () => {
-				const preview = document.getElementById(
-					input.dataset.themeSwitchTarget ?? "",
-				);
-				preview?.classList.toggle("t-dark", input.checked);
-				preview?.classList.toggle("t-light", !input.checked);
-			});
-		});
+document
+  .querySelectorAll<HTMLInputElement>("[data-theme-switch-target]")
+  .forEach((input) => {
+    input.addEventListener("change", () => {
+      const preview = document.getElementById(
+        input.dataset.themeSwitchTarget ?? "",
+      );
+      preview?.classList.toggle("t-dark", input.checked);
+      preview?.classList.toggle("t-light", !input.checked);
+    });
+  });
 </script>

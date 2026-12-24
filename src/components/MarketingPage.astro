@@ -4,51 +4,99 @@ import SiteLayout from "../layouts/SiteLayout.astro";
 import "../styles/marketing-pages.css";
 
 interface Props {
-	title: string;
-	description: string;
-	eyebrow: string;
-	heading: string;
-	intro: string;
-	schema?: Record<string, unknown> | Record<string, unknown>[];
+  title: string;
+  description: string;
+  eyebrow: string;
+  heading: string;
+  intro: string;
+  schema?: Record<string, unknown> | Record<string, unknown>[];
 }
 
 const { title, description, eyebrow, heading, intro, schema } = Astro.props;
 ---
 
 <SiteLayout title={title} description={description} schema={schema}>
-	<div class="marketing-page">
-		<a class="marketing-skip" href="#conteudo">Ir para o conteúdo</a>
-		<header class="marketing-header">
-			<a class="marketing-brand" href="/" aria-label="santo.dev, página inicial"><span class="lg lg-b"><span class="lg__w"><span class="halo">s<svg viewBox="0 0 74 24" aria-hidden="true"><ellipse cx="37" cy="12" rx="32" ry="7.5" fill="none" stroke="var(--acento)" stroke-width="6"></ellipse></svg></span>anto<span class="lg__d">.dev</span></span></span></a>
-			<nav aria-label="Navegação principal">
-				<a href="/criacao-de-sites/">Sites</a>
-				<a href="/visibilidade-no-google/">Visibilidade</a>
-				<a href="/sistemas-sob-medida/">Sistemas</a>
-				<a href="/#projetos">Projetos</a>
-			</nav>
-			<a class="marketing-contact" href={whatsappUrl("Olá! Vim pelo site da santo.dev.")} target="_blank" rel="noopener noreferrer">Fale pelo WhatsApp <span aria-hidden="true">↗</span></a>
-		</header>
-		<main id="conteudo">
-			<section class="marketing-hero">
-				<div class="marketing-wrap">
-					<a class="marketing-back" href="/">← Página inicial</a>
-					<p class="marketing-eyebrow">{eyebrow}</p>
-					<h1>{heading}</h1>
-					<p class="marketing-intro">{intro}</p>
-					<div class="marketing-actions">
-						<a class="marketing-button" href={whatsappUrl("Olá! Quero conversar sobre um projeto.")} target="_blank" rel="noopener noreferrer">Conversar sobre um projeto <span aria-hidden="true">↗</span></a>
-						<a class="marketing-text-link" href="/#projetos">Ver projetos</a>
-					</div>
-				</div>
-			</section>
-			<div class="marketing-wrap marketing-content"><slot /></div>
-		</main>
-		<footer class="marketing-footer">
-			<div class="marketing-wrap">
-				<a class="marketing-brand" href="/"><span class="lg lg-b"><span class="lg__w"><span class="halo">s<svg viewBox="0 0 74 24" aria-hidden="true"><ellipse cx="37" cy="12" rx="32" ry="7.5" fill="none" stroke="var(--acento)" stroke-width="6"></ellipse></svg></span>anto<span class="lg__d">.dev</span></span></span></a>
-				<p>Salvador, BA · Atendimento remoto em todo o Brasil</p>
-				<a href={`mailto:${SITE.email}`}>{SITE.email}</a>
-			</div>
-		</footer>
-	</div>
+  <div class="marketing-page">
+    <a class="marketing-skip" href="#conteudo">Ir para o conteúdo</a>
+    <header class="marketing-header">
+      <a class="marketing-brand" href="/" aria-label="santo.dev, página inicial"
+        ><span class="lg lg-b"
+          ><span class="lg__w"
+            ><span class="halo"
+              >s<svg viewBox="0 0 74 24" aria-hidden="true">
+                <ellipse
+                  cx="37"
+                  cy="12"
+                  rx="32"
+                  ry="7.5"
+                  fill="none"
+                  stroke="var(--acento)"
+                  stroke-width="6"
+                ></ellipse>
+              </svg></span
+            >anto<span class="lg__d">.dev</span></span
+          ></span
+        ></a
+      >
+      <nav aria-label="Navegação principal">
+        <a href="/criacao-de-sites/">Sites</a>
+        <a href="/visibilidade-no-google/">Visibilidade</a>
+        <a href="/sistemas-sob-medida/">Sistemas</a>
+        <a href="/#projetos">Projetos</a>
+      </nav>
+      <a
+        class="marketing-contact"
+        href={whatsappUrl("Olá! Vim pelo site da santo.dev.")}
+        target="_blank"
+        rel="noopener noreferrer"
+        >Fale pelo WhatsApp <span aria-hidden="true">↗</span></a
+      >
+    </header>
+    <main id="conteudo">
+      <section class="marketing-hero">
+        <div class="marketing-wrap">
+          <a class="marketing-back" href="/">← Página inicial</a>
+          <p class="marketing-eyebrow">{eyebrow}</p>
+          <h1>{heading}</h1>
+          <p class="marketing-intro">{intro}</p>
+          <div class="marketing-actions">
+            <a
+              class="marketing-button"
+              href={whatsappUrl("Olá! Quero conversar sobre um projeto.")}
+              target="_blank"
+              rel="noopener noreferrer"
+              >Conversar sobre um projeto <span aria-hidden="true">↗</span></a
+            >
+            <a class="marketing-text-link" href="/#projetos">Ver projetos</a>
+          </div>
+        </div>
+      </section>
+      <div class="marketing-wrap marketing-content"><slot /></div>
+    </main>
+    <footer class="marketing-footer">
+      <div class="marketing-wrap">
+        <a class="marketing-brand" href="/"
+          ><span class="lg lg-b"
+            ><span class="lg__w"
+              ><span class="halo"
+                >s<svg viewBox="0 0 74 24" aria-hidden="true">
+                  <ellipse
+                    cx="37"
+                    cy="12"
+                    rx="32"
+                    ry="7.5"
+                    fill="none"
+                    stroke="var(--acento)"
+                    stroke-width="6"
+                  ></ellipse>
+                </svg></span
+              >anto<span class="lg__d">.dev</span></span
+            ></span
+          ></a
+        >
+        <p>Salvador, BA · Atendimento remoto em todo o Brasil</p>
+        <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
+      </div>
+    </footer>
+  </div>
 </SiteLayout>

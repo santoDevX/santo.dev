@@ -8,10 +8,13 @@ const { fontSize, paddingTop } = Astro.props;
 ---
 
 <span class="lg lg-b">
-  <span class="lg__w" style={`font-size:${fontSize}px;padding-top:${paddingTop}px`}>
+  <span
+    class="lg__w"
+    style={`font-size:${fontSize}px;padding-top:${paddingTop}px`}
+  >
     <span class="halo">
       s
-      <svg viewBox="0 0 74 24" style="top:-0.13em" aria-hidden="true">
+      <svg viewBox="0 0 74 24" style="top: -0.13em;" aria-hidden="true">
         <ellipse
           cx="37"
           cy="12"
@@ -19,7 +22,8 @@ const { fontSize, paddingTop } = Astro.props;
           ry="7.5"
           fill="none"
           stroke="var(--acento)"
-          stroke-width="7"></ellipse>
+          stroke-width="7"
+        ></ellipse>
       </svg>
     </span>
     anto<span class="lg__d">.dev</span>

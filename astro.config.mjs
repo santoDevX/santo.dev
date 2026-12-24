@@ -1,18 +1,18 @@
 // @ts-check
-import { defineConfig } from 'astro/config';
 
-import tailwindcss from '@tailwindcss/vite';
+import sitemap from "@astrojs/sitemap";
 
-import sitemap from '@astrojs/sitemap';
+import tailwindcss from "@tailwindcss/vite";
+import { defineConfig } from "astro/config";
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://santo.dev.br',
+  site: "https://santo.dev.br",
   integrations: [
-    sitemap({ filter: (page) => page !== 'https://santo.dev.br/styleguide/' })
+    sitemap({ filter: (page) => page !== "https://santo.dev.br/styleguide/" }),
   ],
 
   vite: {
-    plugins: [tailwindcss()]
-  }
+    plugins: [tailwindcss()],
+  },
 });

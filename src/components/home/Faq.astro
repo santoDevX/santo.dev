@@ -12,17 +12,15 @@ const unansweredMessage =
       <h2 id="t-faq">Perguntas frequentes</h2>
     </div>
     <div>
-      {
-        faq.map((item) => (
-          <details class="perg">
-            <summary>
-              {item.question}
-              <span class="mais" aria-hidden="true" />
-            </summary>
-            <p>{item.answer}</p>
-          </details>
-        ))
-      }
+      {faq.map((item) => (
+        <details class="perg">
+          <summary>
+            {item.question}
+            <span class="mais" aria-hidden="true" />
+          </summary>
+          <p>{item.answer}</p>
+        </details>
+      ))}
       <p class="faq__mais">
         Não achou a sua?{" "}
         <a

@@ -10,14 +10,12 @@ import { guarantees } from "../../data/home";
       contrato, por escrito.
     </p>
     <ul>
-      {
-        guarantees.map((item) => (
-          <li>
-            <h3>{item.title}</h3>
-            <p>{item.text}</p>
-          </li>
-        ))
-      }
+      {guarantees.map((item) => (
+        <li>
+          <h3>{item.title}</h3>
+          <p>{item.text}</p>
+        </li>
+      ))}
     </ul>
   </div>
 </section>

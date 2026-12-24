@@ -7,15 +7,13 @@ import { serviceLinks } from "../../data/home";
     <p class="rot">Como podemos ajudar</p>
     <h2 id="t-servicos-detalhe">Conheça cada serviço</h2>
     <div class="servicos-detalhe__links">
-      {
-        serviceLinks.map((link) => (
-          <a href={link.href}>
-            <strong>{link.title}</strong>
-            <span>{link.text}</span>
-            <b aria-hidden="true">↗</b>
-          </a>
-        ))
-      }
+      {serviceLinks.map((link) => (
+        <a href={link.href}>
+          <strong>{link.title}</strong>
+          <span>{link.text}</span>
+          <b aria-hidden="true">↗</b>
+        </a>
+      ))}
     </div>
   </div>
 </section>

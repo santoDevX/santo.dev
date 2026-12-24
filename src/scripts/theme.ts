@@ -26,8 +26,8 @@ function setTheme(theme: "light" | "dark") {
 }
 
 setTheme(initialTheme);
-buttons.forEach((button) =>
+for (const button of buttons) {
   button.addEventListener("click", () => {
     setTheme(root?.classList.contains("t-dark") ? "light" : "dark");
-  }),
-);
+  });
+}

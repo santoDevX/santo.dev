@@ -1,74 +1,322 @@
 .marketing-page {
-	--mp-bg: #f3f3ef;
-	--mp-card: #fff;
-	--mp-ink: #1b201d;
-	--mp-muted: #53595a;
-	--mp-line: #d9dbd4;
-	--mp-green: #0e5c4c;
-	--mp-accent: #a8481f;
-	--acento: #a8481f;
-	--apoio: #53595a;
-	--texto: #1b201d;
-	min-height: 100vh;
-	background: var(--mp-bg);
-	color: var(--mp-ink);
-	font-family: "Public Sans", system-ui, sans-serif;
+  --mp-bg: #f3f3ef;
+  --mp-card: #fff;
+  --mp-ink: #1b201d;
+  --mp-muted: #53595a;
+  --mp-line: #d9dbd4;
+  --mp-green: #0e5c4c;
+  --mp-accent: #a8481f;
+  --acento: #a8481f;
+  --apoio: #53595a;
+  --texto: #1b201d;
+  min-height: 100vh;
+  background: var(--mp-bg);
+  color: var(--mp-ink);
+  font-family: "Public Sans", system-ui, sans-serif;
 }
-.marketing-page *, .marketing-page *::before, .marketing-page *::after { box-sizing: border-box; }
-.marketing-page a { color: inherit; }
-.marketing-wrap { width: min(100% - 2.5rem, 72rem); margin-inline: auto; }
-.marketing-skip { position: absolute; top: -5rem; left: 1rem; z-index: 10; background: white; padding: .75rem 1rem; }
-.marketing-skip:focus { top: 1rem; }
-.marketing-header { min-height: 5rem; display: flex; align-items: center; justify-content: space-between; gap: 1.25rem; padding: .75rem max(1.25rem, calc((100vw - 72rem)/2)); border-bottom: 1px solid var(--mp-line); }
-.marketing-brand { display: block; color: var(--mp-ink) !important; line-height: 0; text-decoration: none; white-space: nowrap; }
-.marketing-brand .lg__w { font: 600 1.5rem/1 "Schibsted Grotesk", sans-serif; letter-spacing: -.03em; }
-.marketing-brand .lg__d { color: var(--mp-muted); font-weight: 500; }
-.marketing-brand .halo { position: relative; display: inline-block; }
-.marketing-brand .halo svg { position: absolute; top: -.03em; left: 54%; width: .66em; height: .22em; overflow: visible; transform: translateX(-50%); }
-.marketing-header nav { display: flex; align-items: center; gap: clamp(.6rem, 2vw, 1.5rem); }
-.marketing-header nav a, .marketing-contact { font-size: .875rem; font-weight: 600; text-decoration: none; }
-.marketing-header nav a:hover, .marketing-footer a:hover { color: var(--mp-green); text-decoration: underline; text-underline-offset: .2em; }
-.marketing-contact { color: var(--mp-green) !important; white-space: nowrap; }
-.marketing-hero { padding: clamp(4rem, 9vw, 8rem) 0 clamp(3rem, 7vw, 6rem); border-bottom: 1px solid var(--mp-line); }
-.marketing-back { color: var(--mp-muted) !important; font-size: .9rem; text-decoration-thickness: 1px; text-underline-offset: .25em; }
-.marketing-eyebrow { margin: 3rem 0 1rem; color: var(--mp-green); font-size: .76rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
-.marketing-hero h1 { max-width: 58rem; margin: 0; font: 600 clamp(2.7rem, 7vw, 5.5rem)/.99 "Schibsted Grotesk", sans-serif; letter-spacing: -.055em; text-wrap: balance; }
-.marketing-intro { max-width: 46rem; margin: 1.5rem 0 0; color: var(--mp-muted); font-size: clamp(1.1rem, 2.3vw, 1.35rem); line-height: 1.65; text-wrap: pretty; }
-.marketing-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 1.25rem; margin-top: 2rem; }
-.marketing-button { display: inline-flex; align-items: center; gap: .65rem; min-height: 3.25rem; padding: .8rem 1.25rem; border-radius: .35rem; background: var(--mp-green); color: #fff !important; font-weight: 650; text-decoration: none; }
-.marketing-button:hover { background: #0a4a3d; }
-.marketing-text-link { color: var(--mp-green) !important; font-weight: 650; text-underline-offset: .25em; }
-.marketing-content { padding-block: 3.5rem 5rem; }
-.marketing-section { padding: 2rem 0 3.5rem; border-bottom: 1px solid var(--mp-line); }
-.marketing-section h2 { max-width: 48rem; margin: 0; font: 600 clamp(1.8rem, 4vw, 2.7rem)/1.08 "Schibsted Grotesk", sans-serif; letter-spacing: -.035em; text-wrap: balance; }
-.marketing-section > p { max-width: 48rem; margin: 1.2rem 0 0; color: var(--mp-muted); font-size: 1.05rem; line-height: 1.75; }
-.marketing-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem; }
-.marketing-card { padding: clamp(1.25rem, 3vw, 2rem); border: 1px solid var(--mp-line); border-radius: .7rem; background: var(--mp-card); }
-.marketing-card h3 { margin: 0; font: 600 1.25rem/1.25 "Schibsted Grotesk", sans-serif; letter-spacing: -.02em; }
-.marketing-card p { margin: .75rem 0 0; color: var(--mp-muted); line-height: 1.7; }
-.marketing-list { display: grid; gap: .75rem; max-width: 50rem; margin: 1.5rem 0 0; padding: 0; list-style: none; }
-.marketing-list li { position: relative; padding-left: 1.5rem; color: var(--mp-muted); line-height: 1.65; }
-.marketing-list li::before { content: ""; position: absolute; top: .58em; left: 0; width: .55rem; height: .55rem; border-radius: 50%; background: var(--mp-green); }
-.marketing-faq { max-width: 52rem; margin-top: 1.25rem; }
-.marketing-faq details { padding: 1.1rem 0; border-bottom: 1px solid var(--mp-line); }
-.marketing-faq summary { cursor: pointer; font-weight: 650; line-height: 1.5; }
-.marketing-faq p { margin: .75rem 0 0; color: var(--mp-muted); line-height: 1.7; }
-.marketing-project-image { display: block; width: 100%; height: auto; margin: 2rem 0; border: 1px solid var(--mp-line); border-radius: .75rem; }
-.marketing-status { display: inline-flex; margin: 1.25rem 0 0; padding: .45rem .7rem; border: 1px solid var(--mp-green); border-radius: 99px; color: var(--mp-green); font-size: .8rem; font-weight: 700; }
-.marketing-footer { padding: 2rem 0; border-top: 1px solid var(--mp-line); }
-.marketing-footer .marketing-wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; }
-.marketing-footer p { margin: 0; color: var(--mp-muted); font-size: .9rem; }
-.marketing-footer > div > a:last-child { color: var(--mp-green); font-weight: 600; }
+.marketing-page *,
+.marketing-page *::before,
+.marketing-page *::after {
+  box-sizing: border-box;
+}
+.marketing-page a {
+  color: inherit;
+}
+.marketing-wrap {
+  width: min(100% - 2.5rem, 72rem);
+  margin-inline: auto;
+}
+.marketing-skip {
+  position: absolute;
+  top: -5rem;
+  left: 1rem;
+  z-index: 10;
+  background: white;
+  padding: 0.75rem 1rem;
+}
+.marketing-skip:focus {
+  top: 1rem;
+}
+.marketing-header {
+  min-height: 5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  padding: 0.75rem max(1.25rem, calc((100vw - 72rem) / 2));
+  border-bottom: 1px solid var(--mp-line);
+}
+.marketing-brand {
+  display: block;
+  color: var(--mp-ink) !important;
+  line-height: 0;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.marketing-brand .lg__w {
+  font:
+    600 1.5rem / 1 "Schibsted Grotesk",
+    sans-serif;
+  letter-spacing: -0.03em;
+}
+.marketing-brand .lg__d {
+  color: var(--mp-muted);
+  font-weight: 500;
+}
+.marketing-brand .halo {
+  position: relative;
+  display: inline-block;
+}
+.marketing-brand .halo svg {
+  position: absolute;
+  top: -0.03em;
+  left: 54%;
+  width: 0.66em;
+  height: 0.22em;
+  overflow: visible;
+  transform: translateX(-50%);
+}
+.marketing-header nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.6rem, 2vw, 1.5rem);
+}
+.marketing-header nav a,
+.marketing-contact {
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.marketing-header nav a:hover,
+.marketing-footer a:hover {
+  color: var(--mp-green);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.marketing-contact {
+  color: var(--mp-green) !important;
+  white-space: nowrap;
+}
+.marketing-hero {
+  padding: clamp(4rem, 9vw, 8rem) 0 clamp(3rem, 7vw, 6rem);
+  border-bottom: 1px solid var(--mp-line);
+}
+.marketing-back {
+  color: var(--mp-muted) !important;
+  font-size: 0.9rem;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.25em;
+}
+.marketing-eyebrow {
+  margin: 3rem 0 1rem;
+  color: var(--mp-green);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.marketing-hero h1 {
+  max-width: 58rem;
+  margin: 0;
+  font:
+    600 clamp(2.7rem, 7vw, 5.5rem) / 0.99 "Schibsted Grotesk",
+    sans-serif;
+  letter-spacing: -0.055em;
+  text-wrap: balance;
+}
+.marketing-intro {
+  max-width: 46rem;
+  margin: 1.5rem 0 0;
+  color: var(--mp-muted);
+  font-size: clamp(1.1rem, 2.3vw, 1.35rem);
+  line-height: 1.65;
+  text-wrap: pretty;
+}
+.marketing-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  margin-top: 2rem;
+}
+.marketing-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-height: 3.25rem;
+  padding: 0.8rem 1.25rem;
+  border-radius: 0.35rem;
+  background: var(--mp-green);
+  color: #fff !important;
+  font-weight: 650;
+  text-decoration: none;
+}
+.marketing-button:hover {
+  background: #0a4a3d;
+}
+.marketing-text-link {
+  color: var(--mp-green) !important;
+  font-weight: 650;
+  text-underline-offset: 0.25em;
+}
+.marketing-content {
+  padding-block: 3.5rem 5rem;
+}
+.marketing-section {
+  padding: 2rem 0 3.5rem;
+  border-bottom: 1px solid var(--mp-line);
+}
+.marketing-section h2 {
+  max-width: 48rem;
+  margin: 0;
+  font:
+    600 clamp(1.8rem, 4vw, 2.7rem) / 1.08 "Schibsted Grotesk",
+    sans-serif;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+.marketing-section > p {
+  max-width: 48rem;
+  margin: 1.2rem 0 0;
+  color: var(--mp-muted);
+  font-size: 1.05rem;
+  line-height: 1.75;
+}
+.marketing-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+.marketing-card {
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid var(--mp-line);
+  border-radius: 0.7rem;
+  background: var(--mp-card);
+}
+.marketing-card h3 {
+  margin: 0;
+  font:
+    600 1.25rem / 1.25 "Schibsted Grotesk",
+    sans-serif;
+  letter-spacing: -0.02em;
+}
+.marketing-card p {
+  margin: 0.75rem 0 0;
+  color: var(--mp-muted);
+  line-height: 1.7;
+}
+.marketing-list {
+  display: grid;
+  gap: 0.75rem;
+  max-width: 50rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.marketing-list li {
+  position: relative;
+  padding-left: 1.5rem;
+  color: var(--mp-muted);
+  line-height: 1.65;
+}
+.marketing-list li::before {
+  content: "";
+  position: absolute;
+  top: 0.58em;
+  left: 0;
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 50%;
+  background: var(--mp-green);
+}
+.marketing-faq {
+  max-width: 52rem;
+  margin-top: 1.25rem;
+}
+.marketing-faq details {
+  padding: 1.1rem 0;
+  border-bottom: 1px solid var(--mp-line);
+}
+.marketing-faq summary {
+  cursor: pointer;
+  font-weight: 650;
+  line-height: 1.5;
+}
+.marketing-faq p {
+  margin: 0.75rem 0 0;
+  color: var(--mp-muted);
+  line-height: 1.7;
+}
+.marketing-project-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 2rem 0;
+  border: 1px solid var(--mp-line);
+  border-radius: 0.75rem;
+}
+.marketing-status {
+  display: inline-flex;
+  margin: 1.25rem 0 0;
+  padding: 0.45rem 0.7rem;
+  border: 1px solid var(--mp-green);
+  border-radius: 99px;
+  color: var(--mp-green);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+.marketing-footer {
+  padding: 2rem 0;
+  border-top: 1px solid var(--mp-line);
+}
+.marketing-footer .marketing-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.marketing-footer p {
+  margin: 0;
+  color: var(--mp-muted);
+  font-size: 0.9rem;
+}
+.marketing-footer > div > a:last-child {
+  color: var(--mp-green);
+  font-weight: 600;
+}
 @media (max-width: 760px) {
-	.marketing-header { flex-wrap: wrap; }
-	.marketing-header nav { order: 3; width: 100%; overflow-x: auto; padding-block: .6rem; }
-	.marketing-header nav a { white-space: nowrap; }
-	.marketing-contact { margin-left: auto; }
-	.marketing-grid { grid-template-columns: 1fr; }
+  .marketing-header {
+    flex-wrap: wrap;
+  }
+  .marketing-header nav {
+    order: 3;
+    width: 100%;
+    overflow-x: auto;
+    padding-block: 0.6rem;
+  }
+  .marketing-header nav a {
+    white-space: nowrap;
+  }
+  .marketing-contact {
+    margin-left: auto;
+  }
+  .marketing-grid {
+    grid-template-columns: 1fr;
+  }
 }
 @media (max-width: 480px) {
-	.marketing-wrap { width: min(100% - 2rem, 72rem); }
-	.marketing-header { padding-inline: 1rem; }
-	.marketing-brand { font-size: 1.35rem; }
-	.marketing-contact { font-size: .78rem; }
+  .marketing-wrap {
+    width: min(100% - 2rem, 72rem);
+  }
+  .marketing-header {
+    padding-inline: 1rem;
+  }
+  .marketing-brand {
+    font-size: 1.35rem;
+  }
+  .marketing-contact {
+    font-size: 0.78rem;
+  }
 }

@@ -18,7 +18,8 @@ import WhatsAppLink from "../ui/WhatsAppLink.astro";
         <WhatsAppLink
           class="btn btn--p"
           message="Olá! Quero trazer mais clientes e ganhar tempo no meu negócio. Podemos conversar?"
-        >Conversar pelo WhatsApp</WhatsAppLink>
+          text="Conversar pelo WhatsApp"
+        />
         <a class="btn btn--s" href="#projetos">Ver projetos</a>
       </div>
     </div>
@@ -26,14 +27,12 @@ import WhatsAppLink from "../ui/WhatsAppLink.astro";
       <div class="ad__b">
         <p class="ad__t">Sua empresa não precisa funcionar assim:</p>
         <ul>
-          {
-            heroProblems.map((text) => (
-              <li>
-                <X size={18} color="var(--erro)" stroke-width={2.2} />
-                {text}
-              </li>
-            ))
-          }
+          {heroProblems.map((text) => (
+            <li>
+              <X size={18} color="var(--erro)" stroke-width={2.2} />
+              {text}
+            </li>
+          ))}
         </ul>
       </div>
       <div class="ad__b">
@@ -41,14 +40,12 @@ import WhatsAppLink from "../ui/WhatsAppLink.astro";
           Mais organização, visibilidade e oportunidades com a santo.dev:
         </p>
         <ul>
-          {
-            heroBenefits.map((text) => (
-              <li>
-                <Check size={18} color="var(--principal)" stroke-width={2.2} />
-                {text}
-              </li>
-            ))
-          }
+          {heroBenefits.map((text) => (
+            <li>
+              <Check size={18} color="var(--principal)" stroke-width={2.2} />
+              {text}
+            </li>
+          ))}
         </ul>
       </div>
     </div>

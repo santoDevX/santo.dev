@@ -15,7 +15,8 @@ import WhatsAppLink from "../ui/WhatsAppLink.astro";
           <WhatsAppLink
             class="btn btn--inv"
             message="Olá! Quero marcar uma chamada rápida para contar como o meu negócio funciona hoje."
-          >Conversar pelo WhatsApp</WhatsAppLink>
+            text="Conversar pelo WhatsApp"
+          />
         </div>
       </div>
       <div class="cta__lv">
@@ -28,8 +29,8 @@ import WhatsAppLink from "../ui/WhatsAppLink.astro";
       </div>
     </div>
     <div class="contato">
-      {
-        contactItems.map(({ icon: Icon, label, value, note, href, external }) => (
+      {contactItems.map(
+        ({ icon: Icon, label, value, note, href, external }) => (
           <a
             class="ct"
             href={href}
@@ -45,8 +46,8 @@ import WhatsAppLink from "../ui/WhatsAppLink.astro";
               {note && <small>{note}</small>}
             </span>
           </a>
-        ))
-      }
+        ),
+      )}
     </div>
   </div>
 </section>
