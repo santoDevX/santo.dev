@@ -1,0 +1,29 @@
+---
+import { X } from "@lucide/astro";
+import { challenges } from "../../data/home";
+---
+
+<section class="sec sec--dsf" id="desafios" aria-labelledby="t-dsf">
+  <div class="wrap">
+    <div class="faz__cab">
+      <h2 id="t-dsf">Algum destes desafios acontece no seu negócio?</h2>
+      <p class="lead">
+        Sua empresa pode estar perdendo clientes, tempo e oportunidades sem que
+        você perceba.
+      </p>
+    </div>
+    <ul class="dsf">
+      {
+        challenges.map((item) => (
+          <li>
+            <h3>
+              <X size={20} color="var(--erro)" stroke-width={2.2} />
+              <span>{item.title}</span>
+            </h3>
+            <p>{item.text}</p>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</section>

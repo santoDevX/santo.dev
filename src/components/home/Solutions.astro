@@ -1,0 +1,29 @@
+---
+import { Check } from "@lucide/astro";
+import { solutions } from "../../data/home";
+---
+
+<section class="sec sec--sol" id="fazemos" aria-labelledby="t-faz">
+  <div class="wrap">
+    <div class="faz__cab">
+      <h2 id="t-faz">A tecnologia certa pode resolver muitos deles.</h2>
+      <p class="lead">
+        Criamos soluções para ajudar sua empresa a conquistar clientes,
+        organizar o trabalho e atender melhor.
+      </p>
+    </div>
+    <ul class="sol">
+      {
+        solutions.map((item) => (
+          <li>
+            <h3>
+              <Check size={20} color="var(--principal)" stroke-width={2.4} />
+              <span>{item.title}</span>
+            </h3>
+            <p>{item.text}</p>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</section>

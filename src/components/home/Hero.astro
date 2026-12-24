@@ -1,0 +1,56 @@
+---
+import { Check, X } from "@lucide/astro";
+import { heroBenefits, heroProblems } from "../../data/home";
+import WhatsAppLink from "../ui/WhatsAppLink.astro";
+---
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Seja encontrado. Transforme visibilidade em novos clientes.</h1>
+      <p class="lead">
+        Desenvolvemos sites profissionais para sua empresa ser encontrada no
+        Google e nas ferramentas de inteligência artificial, além de estratégias
+        para atrair clientes e sistemas personalizados para simplificar
+        processos, automatizar tarefas e melhorar a gestão do seu negócio.
+      </p>
+      <div class="btns">
+        <WhatsAppLink
+          class="btn btn--p"
+          message="Olá! Quero trazer mais clientes e ganhar tempo no meu negócio. Podemos conversar?"
+        >Conversar pelo WhatsApp</WhatsAppLink>
+        <a class="btn btn--s" href="#projetos">Ver projetos</a>
+      </div>
+    </div>
+    <div class="ad">
+      <div class="ad__b">
+        <p class="ad__t">Sua empresa não precisa funcionar assim:</p>
+        <ul>
+          {
+            heroProblems.map((text) => (
+              <li>
+                <X size={18} color="var(--erro)" stroke-width={2.2} />
+                {text}
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+      <div class="ad__b">
+        <p class="ad__t">
+          Mais organização, visibilidade e oportunidades com a santo.dev:
+        </p>
+        <ul>
+          {
+            heroBenefits.map((text) => (
+              <li>
+                <Check size={18} color="var(--principal)" stroke-width={2.2} />
+                {text}
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>

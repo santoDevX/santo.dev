@@ -1,0 +1,52 @@
+---
+import { contactItems } from "../../data/home";
+import WhatsAppLink from "../ui/WhatsAppLink.astro";
+---
+
+<section id="contato" aria-label="Contato">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2>Conte como o seu negócio funciona hoje.</h2>
+        <p>
+          Numa chamada rápida, você sai sabendo o que dá para melhorar primeiro.
+        </p>
+        <div class="btns">
+          <WhatsAppLink
+            class="btn btn--inv"
+            message="Olá! Quero marcar uma chamada rápida para contar como o meu negócio funciona hoje."
+          >Conversar pelo WhatsApp</WhatsAppLink>
+        </div>
+      </div>
+      <div class="cta__lv">
+        <p>Ajuda trazer para a conversa</p>
+        <ul>
+          <li>Onde os clientes encontram vocês hoje</li>
+          <li>A planilha, o caderno ou os prints que vocês usam</li>
+          <li>O que mais toma tempo da equipe</li>
+        </ul>
+      </div>
+    </div>
+    <div class="contato">
+      {
+        contactItems.map(({ icon: Icon, label, value, note, href, external }) => (
+          <a
+            class="ct"
+            href={href}
+            target={external ? "_blank" : undefined}
+            rel={external ? "noopener noreferrer" : undefined}
+          >
+            <span class="ct__i">
+              <Icon size={20} stroke-width={1.8} />
+            </span>
+            <span class="ct__t">
+              <span class="ct__r">{label}</span>
+              <strong>{value}</strong>
+              {note && <small>{note}</small>}
+            </span>
+          </a>
+        ))
+      }
+    </div>
+  </div>
+</section>

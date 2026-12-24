@@ -1,0 +1,52 @@
+---
+import { Menu } from "@lucide/astro";
+import Logo from "../ui/Logo.astro";
+import ThemeToggle from "../ui/ThemeToggle.astro";
+import WhatsAppLink from "../ui/WhatsAppLink.astro";
+
+const message =
+  "Olá! Vim pelo site da santo.dev e quero falar com um especialista sobre o meu negócio.";
+---
+
+<header class="top">
+  <div class="wrap">
+    <a class="top__logo" href="#topo" aria-label="santo.dev, início">
+      <Logo fontSize={26} paddingTop={5} />
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#desafios">O que fazemos</a>
+      <a href="#como">Como trabalhamos</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato">Contato</a>
+      <ThemeToggle />
+      <WhatsAppLink
+        class="btn btn--p top__cta"
+        message={message}
+        iconSize={18}
+      >Fale com um especialista</WhatsAppLink>
+    </nav>
+    <div class="top__cel">
+      <ThemeToggle />
+      <WhatsAppLink
+        class="btn btn--p top__wa"
+        message={message}
+        label="Fale com um especialista pelo WhatsApp"
+      />
+      <details class="mnav">
+        <summary>
+          <Menu size={18} stroke-width={1.8} />
+          <span class="mnav__t">Menu</span>
+        </summary>
+        <div class="mnav__p">
+          <a href="#desafios">O que fazemos</a>
+          <a href="/criacao-de-sites/">Criação de sites</a>
+          <a href="/sistemas-sob-medida/">Sistemas</a>
+          <a href="/visibilidade-no-google/">Visibilidade</a>
+          <a href="#como">Como trabalhamos</a>
+          <a href="#projetos">Projetos</a>
+          <a href="#contato">Contato</a>
+        </div>
+      </details>
+    </div>
+  </div>
+</header>

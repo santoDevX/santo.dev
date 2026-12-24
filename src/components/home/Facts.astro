@@ -1,0 +1,21 @@
+---
+import { facts } from "../../data/home";
+---
+
+<div class="wrap">
+  <ul class="fatos">
+    {
+      facts.map(({ icon: Icon, label, value }) => (
+        <li>
+          <span class="fatos__i" aria-hidden="true">
+            <Icon size={20} stroke-width={1.8} />
+          </span>
+          <p>
+            <span class="fatos__k">{label}</span>
+            <strong>{value}</strong>
+          </p>
+        </li>
+      ))
+    }
+  </ul>
+</div>

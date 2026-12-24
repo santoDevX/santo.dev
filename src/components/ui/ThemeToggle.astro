@@ -1,0 +1,18 @@
+---
+import { Moon, Sun } from "@lucide/astro";
+---
+
+<button
+  class="tema"
+  type="button"
+  data-theme-toggle
+  aria-label="Trocar para o tema escuro"
+  aria-pressed="false"
+>
+  <Moon size={18} stroke-width={1.8} class="tema__lua" />
+  <Sun size={18} stroke-width={1.8} class="tema__sol" />
+</button>
+
+<script>
+  import "../../scripts/theme";
+</script>

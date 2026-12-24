@@ -1,5 +1,6 @@
 ---
 import MarketingPage from "../../components/MarketingPage.astro";
+import { whatsappUrl } from "../../data/site";
 
 const schema = { "@context": "https://schema.org", "@type": "CreativeWork", name: "SantoPet — modelo de site institucional", creator: { "@type": "Organization", name: "santo.dev", url: "https://santo.dev.br/" }, description: "Modelo de site institucional em construção, pensado para apresentar serviços, fotos, horários, localização e agendamento por WhatsApp para um pet shop.", url: "https://santo.dev.br/projetos/santopet/" };
 ---
@@ -19,6 +20,6 @@ const schema = { "@context": "https://schema.org", "@type": "CreativeWork", name
 	<section class="marketing-section">
 		<h2>Quer conversar sobre um site para o seu negócio?</h2>
 		<p>Conheça o serviço de <a class="marketing-text-link" href="/criacao-de-sites/">criação de sites e landing pages</a> ou fale com a santo.dev.</p>
-		<div class="marketing-actions"><a class="marketing-button" href="https://wa.me/5571982603478?text=Ol%C3%A1%21%20Quero%20conversar%20sobre%20um%20site%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener noreferrer">Conversar pelo WhatsApp <span aria-hidden="true">↗</span></a></div>
+		<div class="marketing-actions"><a class="marketing-button" href={whatsappUrl("Olá! Quero conversar sobre um site para o meu negócio.")} target="_blank" rel="noopener noreferrer">Conversar pelo WhatsApp <span aria-hidden="true">↗</span></a></div>
 	</section>
 </MarketingPage>

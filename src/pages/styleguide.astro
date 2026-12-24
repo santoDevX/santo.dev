@@ -1,6 +1,6 @@
 ---
 import SiteLayout from "../layouts/SiteLayout.astro";
-import ThemeSwitch from "../components/ThemeSwitch";
+import ThemeSwitch from "../components/ThemeSwitch.astro";
 import "../styles/styleguide.css";
 
 const lightTokens = [
@@ -44,7 +44,7 @@ const darkTokens = [
 					<p class="guide-kicker">01 / Cor</p>
 					<h2 id="guide-colors">Neutro, verde-mar e um toque de terracota</h2>
 				</div>
-				<ThemeSwitch client:load targetId="guide-preview" />
+				<ThemeSwitch targetId="guide-preview" />
 			</div>
 
 			<div id="guide-preview" class="sx t-light guide-preview">

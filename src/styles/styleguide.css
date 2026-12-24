@@ -235,6 +235,20 @@
 	cursor: pointer;
 }
 
+.guide-switch__input {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	overflow: hidden;
+	clip-path: inset(50%);
+}
+
+.guide-switch:has(:focus-visible) .guide-switch__track {
+	outline: 2px solid #0e5c4c;
+	outline-offset: 2px;
+}
+
 .guide-switch__track {
 	display: inline-flex;
 	align-items: center;
@@ -246,7 +260,7 @@
 	padding: 2px;
 }
 
-.guide-switch[data-state="checked"] .guide-switch__track {
+.guide-switch:has(:checked) .guide-switch__track {
 	border-color: #0e5c4c;
 	background: #0e5c4c;
 }
@@ -259,7 +273,7 @@
 	transition: transform 160ms ease, background-color 160ms ease;
 }
 
-.guide-switch[data-state="checked"] .guide-switch__thumb {
+.guide-switch:has(:checked) .guide-switch__thumb {
 	transform: translateX(1.15rem);
 	background: #fff;
 }

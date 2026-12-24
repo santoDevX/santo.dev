@@ -1,0 +1,39 @@
+---
+import { SITE } from "../../data/site";
+import Logo from "../ui/Logo.astro";
+---
+
+<footer class="rodape">
+  <div class="wrap">
+    <div class="rodape__marca">
+      <a
+        class="top__logo"
+        href="#topo"
+        aria-label="santo.dev, voltar ao topo"
+      >
+        <Logo fontSize={24} paddingTop={4} />
+      </a>
+      <p class="rodape__sobre">
+        A santo.dev é uma fábrica de software de Salvador, BA. Fazemos sites,
+        landing pages e sistemas sob medida para pequenos negócios em todo o
+        Brasil.
+      </p>
+    </div>
+    <nav aria-label="Rodapé">
+      <a href="#desafios">O que fazemos</a>
+      <a href="/criacao-de-sites/">Criação de sites</a>
+      <a href="/sistemas-sob-medida/">Sistemas sob medida</a>
+      <a href="/visibilidade-no-google/">Visibilidade no Google</a>
+      <a href="#como">Como trabalhamos</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#perguntas">Perguntas</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="rodape__styleguide" href="/styleguide/">
+      Guia de marca e interface
+    </a>
+    <p class="rodape__c">
+      © 2026 santo.dev · Salvador, BA · {SITE.phoneDisplay} · {SITE.email}
+    </p>
+  </div>
+</footer>

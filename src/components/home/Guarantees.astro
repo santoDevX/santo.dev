@@ -1,0 +1,23 @@
+---
+import { guarantees } from "../../data/home";
+---
+
+<section class="faixa" aria-labelledby="t-fid">
+  <div class="wrap">
+    <h2 id="t-fid">Sem fidelidade e sem refém</h2>
+    <p class="lead">
+      Você fica porque o serviço funciona, não por causa de multa. Está tudo no
+      contrato, por escrito.
+    </p>
+    <ul>
+      {
+        guarantees.map((item) => (
+          <li>
+            <h3>{item.title}</h3>
+            <p>{item.text}</p>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</section>

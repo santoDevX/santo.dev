@@ -1,4 +1,5 @@
 ---
+import { SITE } from "../data/site";
 import "../styles/global.css";
 
 interface Props {
@@ -18,10 +19,10 @@ const structuredData = [
 		"@type": "Organization",
 		name: "santo.dev",
 	url: "https://santo.dev.br/",
-		email: "contato@santo.dev",
+		email: SITE.email,
 		telephone: "+55-71-98260-3478",
 		areaServed: { "@type": "Country", name: "Brasil" },
-		sameAs: ["https://www.instagram.com/santo.dev/"],
+		sameAs: [SITE.instagramUrl],
 	},
 	{
 		"@context": "https://schema.org",

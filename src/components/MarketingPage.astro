@@ -1,4 +1,5 @@
 ---
+import { SITE, whatsappUrl } from "../data/site";
 import SiteLayout from "../layouts/SiteLayout.astro";
 import "../styles/marketing-pages.css";
 
@@ -25,7 +26,7 @@ const { title, description, eyebrow, heading, intro, schema } = Astro.props;
 				<a href="/sistemas-sob-medida/">Sistemas</a>
 				<a href="/#projetos">Projetos</a>
 			</nav>
-			<a class="marketing-contact" href="https://wa.me/5571982603478?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20santo.dev." target="_blank" rel="noopener noreferrer">Fale pelo WhatsApp <span aria-hidden="true">↗</span></a>
+			<a class="marketing-contact" href={whatsappUrl("Olá! Vim pelo site da santo.dev.")} target="_blank" rel="noopener noreferrer">Fale pelo WhatsApp <span aria-hidden="true">↗</span></a>
 		</header>
 		<main id="conteudo">
 			<section class="marketing-hero">
@@ -35,7 +36,7 @@ const { title, description, eyebrow, heading, intro, schema } = Astro.props;
 					<h1>{heading}</h1>
 					<p class="marketing-intro">{intro}</p>
 					<div class="marketing-actions">
-						<a class="marketing-button" href="https://wa.me/5571982603478?text=Ol%C3%A1%21%20Quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener noreferrer">Conversar sobre um projeto <span aria-hidden="true">↗</span></a>
+						<a class="marketing-button" href={whatsappUrl("Olá! Quero conversar sobre um projeto.")} target="_blank" rel="noopener noreferrer">Conversar sobre um projeto <span aria-hidden="true">↗</span></a>
 						<a class="marketing-text-link" href="/#projetos">Ver projetos</a>
 					</div>
 				</div>
@@ -46,7 +47,7 @@ const { title, description, eyebrow, heading, intro, schema } = Astro.props;
 			<div class="marketing-wrap">
 				<a class="marketing-brand" href="/"><span class="lg lg-b"><span class="lg__w"><span class="halo">s<svg viewBox="0 0 74 24" aria-hidden="true"><ellipse cx="37" cy="12" rx="32" ry="7.5" fill="none" stroke="var(--acento)" stroke-width="6"></ellipse></svg></span>anto<span class="lg__d">.dev</span></span></span></a>
 				<p>Salvador, BA · Atendimento remoto em todo o Brasil</p>
-				<a href="mailto:contato@santo.dev">contato@santo.dev</a>
+				<a href={`mailto:${SITE.email}`}>{SITE.email}</a>
 			</div>
 		</footer>
 	</div>

@@ -1,0 +1,78 @@
+---
+import { ArrowUpRight } from "@lucide/astro";
+import { Image } from "astro:assets";
+import elosparkImage from "../../assets/elospark-dashboard.png";
+---
+
+<section class="sec" id="projetos" aria-labelledby="t-proj">
+  <div class="wrap">
+    <div class="cab cab--pilha">
+      <h2 id="t-proj">Projetos que transformam ideias em resultados.</h2>
+      <p class="lead">
+        Conheça alguns dos projetos que desenvolvemos, combinando design,
+        tecnologia e funcionalidades pensadas para as necessidades de cada
+        negócio.
+      </p>
+    </div>
+    <article class="proj">
+      <div class="proj__tela proj__tela--foto">
+        <Image
+          class="proj__foto"
+          src={elosparkImage}
+          alt="Painel EloSpark em notebook e celular, com estoque, movimentações e alertas de garantia"
+          format="webp"
+          quality={78}
+          loading="lazy"
+        />
+      </div>
+      <div>
+        <div class="tags">
+          <span class="tag tag--p">Sistema web</span>
+          <span class="tag">Em construção</span>
+        </div>
+        <h3>EloSpark</h3>
+        <p>
+          Sistema de gestão de estoque desenvolvido para empresas do setor de
+          baterias. Permite controlar produtos, acompanhar entradas e saídas,
+          gerenciar diferentes locais de armazenamento e monitorar prazos de
+          garantia em um só lugar.
+        </p>
+        <div class="proj__lk">
+          <a class="lk" href="/projetos/elospark/">Conhecer o projeto</a>
+          <a
+            class="lk"
+            href="https://elospark.com.br"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Visitar elospark.com.br
+            <ArrowUpRight size={16} stroke-width={2} />
+          </a>
+        </div>
+      </div>
+    </article>
+    <article class="proj proj--inv">
+      <div class="proj__tela proj__tela--foto">
+        <div class="proj__placeholder" aria-hidden="true">
+          <span>SantoPet</span>
+        </div>
+      </div>
+      <div>
+        <div class="tags">
+          <span class="tag tag--p">Site institucional</span>
+          <span class="tag">Modelo de site</span>
+          <span class="tag">Em construção</span>
+        </div>
+        <h3>SantoPet</h3>
+        <p>
+          O site que adaptamos para pet shops: serviços, fotos, horários,
+          localização e agendamento pelo WhatsApp em uma página.
+        </p>
+        <div class="proj__lk">
+          <a class="lk" href="/projetos/santopet/">Ver o modelo de site</a>
+          <span class="embreve">Link em breve</span>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>

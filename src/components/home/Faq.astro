@@ -1,0 +1,39 @@
+---
+import { faq } from "../../data/home";
+import { whatsappUrl } from "../../data/site";
+
+const unansweredMessage =
+  "Olá! Tenho uma dúvida que não encontrei nas perguntas do site: ";
+---
+
+<section class="sec" id="perguntas" aria-labelledby="t-faq">
+  <div class="wrap faq">
+    <div class="faq__cab">
+      <h2 id="t-faq">Perguntas frequentes</h2>
+    </div>
+    <div>
+      {
+        faq.map((item) => (
+          <details class="perg">
+            <summary>
+              {item.question}
+              <span class="mais" aria-hidden="true" />
+            </summary>
+            <p>{item.answer}</p>
+          </details>
+        ))
+      }
+      <p class="faq__mais">
+        Não achou a sua?{" "}
+        <a
+          class="lk"
+          href={whatsappUrl(unansweredMessage)}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Pergunte pelo WhatsApp
+        </a>
+      </p>
+    </div>
+  </div>
+</section>
