@@ -47,7 +47,3 @@ Para publicação contínua, conecte o repositório `santoDevX/santo.dev` em **W
 - `/sitemap-index.xml` — sitemap gerado pelo Astro.
 
 Os arquivos de fonte e suas licenças estão em `public/fonts/`. A imagem de EloSpark é importada por `astro:assets` e convertida em WebP durante o build.
-
-## Licença
-
-O código é licenciado sob a [Apache License 2.0](LICENSE). O nome e a marca santo.dev, o logo, os textos, as imagens em `public/og/`, o favicon e as imagens de projetos de clientes são propriedade de santo.dev, com todos os direitos reservados, e não estão cobertos por essa licença. As fontes em `public/fonts/` seguem a licença própria indicada em `OFL.txt`.
