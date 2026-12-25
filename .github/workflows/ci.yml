@@ -5,10 +5,11 @@ on:
     branches: [main]
   pull_request:
 
-# Cancela a rodada anterior da mesma branch quando chega um commit novo
+# Cancela a rodada anterior quando chega um commit novo, exceto na main,
+# onde toda rodada deve terminar
 concurrency:
   group: ci-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
 
 permissions:
   contents: read
