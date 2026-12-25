@@ -58,3 +58,6 @@ $RECYCLE.BIN/
 
 # Browser / Lighthouse artifacts
 .lighthouseci/
+
+# Local reference files
+santo.dev, home e marca.html
