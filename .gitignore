@@ -61,3 +61,6 @@ $RECYCLE.BIN/
 
 # Local reference files
 santo.dev, home e marca.html
+
+# Worktrees locais de agentes do Claude Code
+.claude/worktrees/
