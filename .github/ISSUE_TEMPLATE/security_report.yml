@@ -1,0 +1,56 @@
+name: 🔒 Security report
+description: Uma falha de segurança no site, no build ou nas dependências.
+type: Bug
+labels: [security]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Esta issue é pública. Não inclua senhas, tokens, dados pessoais nem um exploit pronto para uso: descreva o problema e o impacto, e os detalhes sensíveis são combinados depois.
+
+  - type: input
+    id: location
+    attributes:
+      label: Onde está o problema
+      description: URL, arquivo do repositório ou dependência afetada.
+      placeholder: https://santo.dev.br/ ou pnpm-lock.yaml (svgo)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Categoria
+      options:
+        - Dependência vulnerável
+        - XSS ou injeção de conteúdo
+        - Headers ou configuração do servidor
+        - Exposição de dados ou segredos
+        - CI ou deploy
+        - Outra
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Descrição
+      description: O que está errado e como foi identificado (scanner, alerta do Dependabot, análise manual).
+    validations:
+      required: true
+
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impacto
+      description: O que alguém conseguiria fazer explorando isso.
+    validations:
+      required: true
+
+  - type: textarea
+    id: references
+    attributes:
+      label: Referências
+      description: CVE, GHSA, advisory ou links que ajudem a entender o problema.
+    validations:
+      required: false

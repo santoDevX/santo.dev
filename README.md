@@ -21,13 +21,18 @@ corepack pnpm dev
 ## Verificações
 
 ```sh
+corepack pnpm check
 corepack pnpm typecheck
 corepack pnpm test
 corepack pnpm build
 corepack pnpm lighthouse
 ```
 
-O workflow do GitHub executa essas quatro verificações em cada push e pull request. O Lighthouse mede as páginas públicas em mobile, com meta de performance ≥95 e 100 em acessibilidade, boas práticas e SEO.
+O workflow do GitHub executa essas cinco verificações em cada push e pull request. O Lighthouse mede as páginas públicas em mobile, com meta de performance ≥95 e 100 em acessibilidade, boas práticas e SEO.
+
+## Contribuição
+
+Fluxo de issues, branches, commits e pull requests em [docs/CONTRIBUTING.md](docs/CONTRIBUTING.md).
 
 ## Dependências
 
@@ -46,8 +51,8 @@ Para publicação contínua, conecte o repositório `santoDevX/santo.dev` em **W
 
 ## Páginas
 
-- `/` — site institucional.
-- `/styleguide/` — cores, tipografia, espaçamento e amostra interativa de tema.
-- `/sitemap-index.xml` — sitemap gerado pelo Astro.
+- `/`: site institucional.
+- `/styleguide/`: cores, tipografia, espaçamento e amostra interativa de tema.
+- `/sitemap-index.xml`: sitemap gerado pelo Astro.
 
 Os arquivos de fonte e suas licenças estão em `public/fonts/`. A imagem de EloSpark é importada por `astro:assets` e convertida em WebP durante o build.
