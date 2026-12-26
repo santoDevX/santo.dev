@@ -15,11 +15,9 @@ fail() {
   exit 1
 }
 
-case "$title" in
-  *—*) fail "Title contains an em dash. Use a comma, colon or parentheses instead." ;;
-esac
+[[ "$title" != *—* ]] || fail "Title contains an em dash. Use a comma, colon or parentheses instead."
 
-[ "$title" = "${title%[[:space:]]}" ] || fail "Title ends with a space. Remove the trailing whitespace."
+[[ "$title" == "${title%[[:space:]]}" ]] || fail "Title ends with a space. Remove the trailing whitespace."
 
 case "$title" in
   *:*) ;;
@@ -41,14 +39,14 @@ if [[ " $types " != *" $type "* ]]; then
 fi
 
 rest="${rest%!}"
-if [ -n "$rest" ]; then
-  [ "$rest" != "()" ] || fail "Scope is empty. Remove '()' or write a scope, e.g. 'fix(seo): ...'."
+if [[ -n "$rest" ]]; then
+  [[ "$rest" != "()" ]] || fail "Scope is empty. Remove '()' or write a scope, e.g. 'fix(seo): ...'."
   [[ "$rest" =~ ^\(.+\)$ ]] || fail "Malformed scope '$rest'. Use parentheses right after the type, e.g. 'fix(seo): ...'."
   [[ "$rest" =~ ^\([A-Za-z0-9._-]+\)$ ]] || fail "Scope '$rest' has invalid characters. Use letters, numbers, '.', '_' or '-'."
 fi
 
 [[ "$description" == " "* ]] || fail "Missing space after ':'. Write 'type: description'."
 [[ "$description" != "  "* ]] || fail "More than one space after ':'. Use a single space."
-[ -n "${description# }" ] || fail "Description is empty. Describe the change after 'type: '."
+[[ -n "${description# }" ]] || fail "Description is empty. Describe the change after 'type: '."
 
 echo "PR title is valid: '$title'"
