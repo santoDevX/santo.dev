@@ -5,7 +5,7 @@ O repositório usa squash merge, então o título vira o commit na main.
 
 Closes #
 
-## O que e por quê
+## O que mudou e por quê
 
 <!-- O que mudou e o motivo. Ligue a issue acima com uma palavra de fechamento. -->
 
