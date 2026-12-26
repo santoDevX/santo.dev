@@ -12,6 +12,10 @@ export default defineConfig({
     sitemap({ filter: (page) => page !== "https://santo.dev.br/styleguide/" }),
   ],
 
+  build: {
+    inlineStylesheets: "always",
+  },
+
   vite: {
     plugins: [tailwindcss()],
   },
