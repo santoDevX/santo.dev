@@ -22,13 +22,12 @@ corepack pnpm dev
 
 ```sh
 corepack pnpm check
-corepack pnpm typecheck
 corepack pnpm test
 corepack pnpm build
 corepack pnpm lighthouse
 ```
 
-O workflow do GitHub executa essas cinco verificações em cada push e pull request. O Lighthouse mede as páginas públicas em mobile, com meta de performance ≥95 e 100 em acessibilidade, boas práticas e SEO.
+O workflow do GitHub executa essas quatro verificações em cada push e pull request. O Lighthouse mede o `dist/` gerado pelo `build`, então rode o `build` antes dele. Ele mede as páginas públicas em mobile, com meta de performance ≥95 e 100 em acessibilidade, boas práticas e SEO.
 
 ## Contribuição
 
@@ -40,14 +39,7 @@ Overrides do pnpm e o motivo de cada um estão em [docs/dependency-overrides.md]
 
 ## Cloudflare Workers
 
-O site é pré-renderizado pelo Astro. O Wrangler publica `dist/` como assets estáticos, sem adaptador Cloudflare.
-
-```sh
-corepack pnpm cf:dev
-corepack pnpm deploy
-```
-
-Para publicação contínua, conecte o repositório `santoDevX/santo.dev` em **Workers & Pages → Create application → Import a repository** no painel Cloudflare. Use a branch `main`, comando de build `pnpm build` e comando de deploy `pnpm dlx wrangler@latest deploy`. O nome do Worker deve ser `santo-dev`. A configuração em `wrangler.jsonc` associa o domínio personalizado `santo.dev.br` ao Worker. O deploy exige a zona `santo.dev.br` ativa na conta.
+O site é pré-renderizado pelo Astro. O Wrangler publica `dist/` como assets estáticos, sem adaptador Cloudflare. O deploy roda no Workers Builds a cada push na `main`.
 
 ## Páginas
 
