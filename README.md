@@ -1,50 +1,61 @@
 # santo.dev
 
-Site da santo.dev, fábrica de software de Salvador, BA. A página apresenta serviços, projetos, processo de trabalho, perguntas frequentes e contato.
+Site institucional da santo.dev, fábrica de software de Salvador, BA: serviços, projetos, processo de trabalho, perguntas frequentes e contato.
+
+**Produção:** [santo.dev.br](https://santo.dev.br)
 
 ## Stack
 
-- Astro com renderização estática e React apenas nas ilhas interativas.
-- Tailwind CSS v4 e tokens CSS da marca.
-- Ark UI para componentes acessíveis no styleguide.
-- pnpm como único gerenciador de pacotes.
+- [Astro](https://docs.astro.build) com renderização estática e TypeScript
+- [Tailwind CSS v4](https://tailwindcss.com/docs) e tokens CSS da marca
+- [Lucide](https://lucide.dev/icons) para ícones
+- [Biome](https://biomejs.dev) para lint, formatação e imports
+- [Vitest](https://vitest.dev) para testes e [Lighthouse CI](https://github.com/GoogleChrome/lighthouse-ci) para orçamentos de qualidade
+- [Cloudflare Workers](https://developers.cloudflare.com/workers/static-assets/) para hospedagem
 
-## Desenvolvimento
+## Como rodar
 
-Requer Node.js 22.23.4 ou mais recente e pnpm 12.15.0.
-
-```sh
-corepack pnpm install
-corepack pnpm dev
-```
-
-## Verificações
+Requer [Node.js](https://nodejs.org) 22.23.4 ou mais recente e [pnpm](https://pnpm.io/installation) 12.15.0.
 
 ```sh
-corepack pnpm check
-corepack pnpm test
-corepack pnpm build
-corepack pnpm lighthouse
+pnpm install
+pnpm dev
 ```
 
-O workflow do GitHub executa essas quatro verificações em cada push e pull request. O Lighthouse mede o `dist/` gerado pelo `build`, então rode o `build` antes dele. Ele mede as páginas públicas em mobile, com meta de performance ≥95 e 100 em acessibilidade, boas práticas e SEO.
+O site abre em `http://localhost:4321`.
 
-## Contribuição
+## Comandos
 
-Fluxo de issues, branches, commits e pull requests em [docs/CONTRIBUTING.md](docs/CONTRIBUTING.md).
-
-## Dependências
-
-Overrides do pnpm e o motivo de cada um estão em [docs/dependency-overrides.md](docs/dependency-overrides.md).
-
-## Cloudflare Workers
-
-O site é pré-renderizado pelo Astro. O Wrangler publica `dist/` como assets estáticos, sem adaptador Cloudflare. O deploy roda no Workers Builds a cada push na `main`.
+| Comando | O que faz |
+| --- | --- |
+| `pnpm dev` | Servidor de desenvolvimento |
+| `pnpm check` | Verifica lint, formatação e imports |
+| `pnpm check:fix` | Igual ao `check`, aplicando as correções seguras |
+| `pnpm typecheck` | Verifica os tipos |
+| `pnpm test` | Testes |
+| `pnpm build` | Verifica os tipos e gera `dist/` |
+| `pnpm preview` | Serve o `dist/` localmente |
+| `pnpm lighthouse` | Mede o `dist/`, exige `pnpm build` antes |
 
 ## Páginas
 
-- `/`: site institucional.
-- `/styleguide/`: cores, tipografia, espaçamento e amostra interativa de tema.
-- `/sitemap-index.xml`: sitemap gerado pelo Astro.
+| Rota | Conteúdo |
+| --- | --- |
+| [`/`](https://santo.dev.br/) | Página inicial |
+| [`/criacao-de-sites/`](https://santo.dev.br/criacao-de-sites/) | Serviço de sites e landing pages |
+| [`/visibilidade-no-google/`](https://santo.dev.br/visibilidade-no-google/) | Serviço de visibilidade orgânica |
+| [`/sistemas-sob-medida/`](https://santo.dev.br/sistemas-sob-medida/) | Serviço de sistemas personalizados |
+| [`/projetos/elospark/`](https://santo.dev.br/projetos/elospark/) | Projeto EloSpark |
+| [`/projetos/santopet/`](https://santo.dev.br/projetos/santopet/) | Modelo SantoPet |
+| [`/styleguide/`](https://santo.dev.br/styleguide/) | Cores, tipografia e espaçamento (fora dos buscadores) |
 
-Os arquivos de fonte e suas licenças estão em `public/fonts/`. A imagem de EloSpark é importada por `astro:assets` e convertida em WebP durante o build.
+## Documentação
+
+- [Arquitetura](docs/architecture.md): estrutura de pastas, camadas, CI e deploy
+- [Contribuição](CONTRIBUTING.md): issues, branches, commits e pull requests
+- [Overrides de dependências](docs/dependency-overrides.md): versões forçadas e o motivo de cada uma
+- [AGENTS.md](AGENTS.md): regras para agentes de IA
+
+## Licença
+
+Código sob [Apache 2.0](LICENSE). As fontes têm licença própria em [public/fonts/OFL.txt](public/fonts/OFL.txt).

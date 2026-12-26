@@ -28,9 +28,11 @@ fix(seo): noindex styleguide
 
 ## Verificações locais
 
+Antes de abrir o PR, rode nesta ordem:
+
 ```sh
-corepack pnpm check
-corepack pnpm test
-corepack pnpm build
-corepack pnpm lighthouse
+pnpm check:fix
+pnpm test
+pnpm build
+pnpm lighthouse
 ```
