@@ -220,13 +220,19 @@ body:has(#topo.t-light) {
   border-radius: 8px;
   background: var(--cartao);
   text-decoration: none;
-  transition:
-    border-color 0.18s ease,
-    transform 0.18s ease;
 }
 .servicos-detalhe__links a:hover {
   border-color: var(--principal);
-  transform: translateY(-2px);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .servicos-detalhe__links a {
+    transition:
+      border-color 0.18s ease,
+      transform 0.18s ease;
+  }
+  .servicos-detalhe__links a:hover {
+    transform: translateY(-2px);
+  }
 }
 .servicos-detalhe__links strong {
   max-width: 18ch;
