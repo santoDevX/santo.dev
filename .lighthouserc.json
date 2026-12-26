@@ -34,7 +34,7 @@
         "resource-summary:script:size": ["error", { "maxNumericValue": 30000, "aggregationMethod": "median" }],
         "resource-summary:total:size": ["error", { "maxNumericValue": 300000, "aggregationMethod": "median" }],
         "is-crawlable": ["error", { "minScore": 1, "aggregationMethod": "median" }],
-        "image-delivery-insight": ["warn", { "minScore": 1, "aggregationMethod": "median" }]
+        "image-delivery-insight": ["error", { "minScore": 1, "aggregationMethod": "median" }]
       }
     }
   }
