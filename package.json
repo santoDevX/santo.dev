@@ -12,7 +12,7 @@
     "preview": "astro preview",
     "astro": "astro",
     "typecheck": "astro check",
-    "test": "vitest run",
+    "test": "vitest run --dir tests",
     "lighthouse": "lhci autorun",
     "check": "biome check",
     "check:fix": "biome check --write"
