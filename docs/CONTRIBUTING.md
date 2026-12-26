@@ -23,14 +23,13 @@ fix(seo): noindex styleguide
 - Preencha o template: o que mudou, por quê, como verificar e o checklist.
 - Use uma palavra de fechamento (`Closes #12`) para ligar a issue.
 - Um PR por assunto. Mudanças visuais levam print de antes e depois.
-- O CI precisa passar: lint, formatação e imports verificados pelo Biome, typecheck, testes, build e orçamentos do Lighthouse.
+- O CI precisa passar: lint, formatação e imports verificados pelo Biome, testes, build (que inclui o typecheck) e orçamentos do Lighthouse.
 - A branch é apagada automaticamente após o merge.
 
 ## Verificações locais
 
 ```sh
 corepack pnpm check
-corepack pnpm typecheck
 corepack pnpm test
 corepack pnpm build
 corepack pnpm lighthouse

@@ -1,14 +1,14 @@
 {
   "ci": {
     "collect": {
-      "startServerCommand": "pnpm preview --host 127.0.0.1",
+      "staticDistDir": "./dist",
       "url": [
-        "http://127.0.0.1:4321/",
-        "http://127.0.0.1:4321/criacao-de-sites/",
-        "http://127.0.0.1:4321/visibilidade-no-google/",
-        "http://127.0.0.1:4321/sistemas-sob-medida/",
-        "http://127.0.0.1:4321/projetos/elospark/",
-        "http://127.0.0.1:4321/projetos/santopet/"
+        "/",
+        "/criacao-de-sites/",
+        "/visibilidade-no-google/",
+        "/sistemas-sob-medida/",
+        "/projetos/elospark/",
+        "/projetos/santopet/"
       ],
       "numberOfRuns": 3,
       "settings": {

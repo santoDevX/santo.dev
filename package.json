@@ -10,12 +10,10 @@
     "dev": "astro dev",
     "build": "astro check && astro build",
     "preview": "astro preview",
-    "cf:dev": "pnpm run build && pnpm dlx wrangler@latest dev",
-    "deploy": "pnpm run build && pnpm dlx wrangler@latest deploy",
     "astro": "astro",
     "typecheck": "astro check",
     "test": "vitest run",
-    "lighthouse": "lhci autorun --config=./.lighthouserc.json",
+    "lighthouse": "lhci autorun",
     "check": "biome check",
     "check:fix": "biome check --write"
   },
