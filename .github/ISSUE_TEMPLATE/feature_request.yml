@@ -1,0 +1,38 @@
+name: ✨ Feature request
+description: Proponha uma nova página, seção ou melhoria.
+type: Feature
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema
+      description: Que necessidade ou dor isso resolve, e para quem (visitantes, clientes, mantenedores)?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposta
+      description: O que deve mudar. Inclua links de mockups ou referências, se tiver.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternativas consideradas
+    validations:
+      required: false
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Critérios de aceite
+      description: Como saber que está pronto.
+      placeholder: |
+        - [ ] Seção visível no mobile e no desktop
+        - [ ] Orçamentos do Lighthouse continuam passando
+    validations:
+      required: true

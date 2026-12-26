@@ -1,0 +1,82 @@
+name: 🐛 Bug report
+description: Algo no site está quebrado, errado ou inacessível.
+type: Bug
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Antes de abrir, procure nas [issues existentes](https://github.com/santoDevX/santo.dev/issues?q=is%3Aissue) para evitar duplicadas.
+
+  - type: input
+    id: url
+    attributes:
+      label: URL da página
+      description: URL completa onde o problema acontece.
+      placeholder: https://santo.dev.br/
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área
+      options:
+        - Layout ou visual
+        - Conteúdo ou texto
+        - Acessibilidade
+        - Performance
+        - SEO ou metadados
+        - Build, CI ou deploy
+        - Outra
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Passos para reproduzir
+      placeholder: |
+        1. Abra a página em uma tela de 375px de largura
+        2. Role até a seção de contato
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Comportamento esperado
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Comportamento atual
+      description: Prints, erros do console ou relatórios do Lighthouse ajudam bastante.
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Navegador, sistema e dispositivo
+      placeholder: Chrome 140, Android 16, Pixel 9
+    validations:
+      required: true
+
+  - type: dropdown
+    id: assistive-tech
+    attributes:
+      label: Tecnologia assistiva
+      description: Preencha se o problema envolve leitor de tela, navegação só por teclado, zoom ou similar.
+      options:
+        - Nenhuma
+        - Leitor de tela
+        - Só teclado
+        - Zoom do navegador ou texto ampliado
+        - Movimento reduzido
+        - Outra
+    validations:
+      required: false
