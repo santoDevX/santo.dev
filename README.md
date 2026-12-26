@@ -51,8 +51,8 @@ Para publicação contínua, conecte o repositório `santoDevX/santo.dev` em **W
 
 ## Páginas
 
-- `/` — site institucional.
-- `/styleguide/` — cores, tipografia, espaçamento e amostra interativa de tema.
-- `/sitemap-index.xml` — sitemap gerado pelo Astro.
+- `/`: site institucional.
+- `/styleguide/`: cores, tipografia, espaçamento e amostra interativa de tema.
+- `/sitemap-index.xml`: sitemap gerado pelo Astro.
 
 Os arquivos de fonte e suas licenças estão em `public/fonts/`. A imagem de EloSpark é importada por `astro:assets` e convertida em WebP durante o build.
