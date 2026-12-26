@@ -3,12 +3,12 @@
     "collect": {
       "staticDistDir": "./dist",
       "url": [
-        "/",
-        "/criacao-de-sites/",
-        "/visibilidade-no-google/",
-        "/sistemas-sob-medida/",
-        "/projetos/elospark/",
-        "/projetos/santopet/"
+        "http://localhost/",
+        "http://localhost/criacao-de-sites/",
+        "http://localhost/visibilidade-no-google/",
+        "http://localhost/sistemas-sob-medida/",
+        "http://localhost/projetos/elospark/",
+        "http://localhost/projetos/santopet/"
       ],
       "numberOfRuns": 3,
       "settings": {
