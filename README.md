@@ -29,6 +29,10 @@ corepack pnpm lighthouse
 
 O workflow do GitHub executa essas quatro verificações em cada push e pull request. O Lighthouse mede as páginas públicas em mobile, com meta de performance ≥95 e 100 em acessibilidade, boas práticas e SEO.
 
+## Dependências
+
+Overrides do pnpm e o motivo de cada um estão em [docs/dependency-overrides.md](docs/dependency-overrides.md).
+
 ## Cloudflare Workers
 
 O site é pré-renderizado pelo Astro. O Wrangler publica `dist/` como assets estáticos, sem adaptador Cloudflare.
