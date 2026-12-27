@@ -3,20 +3,27 @@ O título do PR segue Conventional Commits em inglês, ex.: "fix(seo): add canon
 O repositório usa squash merge, então o título vira o commit na main.
 -->
 
-Closes #
+Closes #<!-- número da issue, ou apague esta linha -->
 
-## O que mudou e por quê
+## Descrição
 
-<!-- O que mudou e o motivo. Ligue a issue acima com uma palavra de fechamento. -->
+<!-- 1 a 3 frases: o que este PR faz, do ponto de vista de quem usa ou lê o código e o por quê (motivo da mudança). -->
 
-## Como verificar
+## Como testar
 
-<!-- Passos ou páginas que o revisor deve conferir. -->
+<!-- Passos para validar a mudança localmente. -->
+
+## Notas para revisão
+
+<!-- Opcional. Pontos de atenção, decisões em aberto, o que ficou fora de escopo de propósito. Apague se não houver nada. -->
 
 ## Checklist
 
-<!-- Lint, tipos, testes, build e Lighthouse já rodam no CI. Aqui fica só o que precisa de olho humano. -->
+<!-- Marque o que se aplica. Nos itens "se aplicável", apague a linha se não for o caso. -->
 
+- [ ] Código segue as convenções do projeto
+- [ ] A mudança está coberta por testes (ou expliquei em Notas por quê não)
 - [ ] Testado manualmente em larguras mobile e desktop, com navegação por teclado (mudanças de interface)
 - [ ] Prints de antes e depois anexados (mudanças visuais)
-- [ ] Docs em `docs/` ou `README.md` atualizados (mudança de comportamento ou setup)
+- [ ] Documentação (`README.md`, `CLAUDE.md`, `docs/`) atualizada quando necessário
+- [ ] Logs não expõem PII (Personally Identifiable Information) ou Dados Pessoais Sensíveis
