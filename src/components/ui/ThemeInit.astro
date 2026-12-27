@@ -1,0 +1,15 @@
+---
+import { THEME_STORAGE_KEY } from "../../data/site";
+---
+
+{/* Roda no <head>, antes de a página ser pintada, para não piscar o tema errado. */}
+<script is:inline define:vars={{ storageKey: THEME_STORAGE_KEY }}>
+let theme = null;
+try {
+  theme = localStorage.getItem(storageKey);
+} catch {}
+if (theme !== "light" && theme !== "dark") {
+  theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+}
+document.documentElement.classList.toggle("t-dark", theme === "dark");
+</script>

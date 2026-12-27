@@ -53,16 +53,6 @@
   },
   "overrides": [
     {
-      "includes": ["src/components/ThemeSwitch.astro"],
-      "linter": {
-        "rules": {
-          "a11y": {
-            "useAriaPropsForRole": "off"
-          }
-        }
-      }
-    },
-    {
       "includes": ["src/pages/styleguide.astro"],
       "linter": {
         "rules": {

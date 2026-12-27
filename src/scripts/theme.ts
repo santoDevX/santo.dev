@@ -1,33 +1,31 @@
-const root = document.querySelector(".sx");
+import { THEME_STORAGE_KEY } from "../data/site";
+
+const root = document.documentElement;
 const buttons = document.querySelectorAll<HTMLButtonElement>(
   "[data-theme-toggle]",
 );
-let stored: string | null = null;
-try {
-  stored = localStorage.getItem("santo-theme");
-} catch {}
-const initialTheme = stored === "dark" || stored === "light" ? stored : "light";
 
-function setTheme(theme: "light" | "dark") {
-  root?.classList.toggle("t-dark", theme === "dark");
-  root?.classList.toggle("t-light", theme === "light");
-  root?.setAttribute("data-theme", theme);
-  try {
-    localStorage.setItem("santo-theme", theme);
-  } catch {}
-  buttons.forEach((button) => {
-    const next = theme === "light" ? "dark" : "light";
+function syncButtons() {
+  const isDark = root.classList.contains("t-dark");
+  for (const button of buttons) {
     button.setAttribute(
       "aria-label",
-      `Trocar para o tema ${next === "dark" ? "escuro" : "claro"}`,
+      `Trocar para o tema ${isDark ? "claro" : "escuro"}`,
     );
-    button.setAttribute("aria-pressed", String(theme === "dark"));
-  });
+    button.setAttribute("aria-pressed", String(isDark));
+  }
 }
 
-setTheme(initialTheme);
+function toggleTheme() {
+  const isDark = !root.classList.contains("t-dark");
+  root.classList.toggle("t-dark", isDark);
+  try {
+    localStorage.setItem(THEME_STORAGE_KEY, isDark ? "dark" : "light");
+  } catch {}
+  syncButtons();
+}
+
+syncButtons();
 for (const button of buttons) {
-  button.addEventListener("click", () => {
-    setTheme(root?.classList.contains("t-dark") ? "light" : "dark");
-  });
+  button.addEventListener("click", toggleTheme);
 }

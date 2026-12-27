@@ -36,7 +36,10 @@ flowchart LR
 
 ## Tema
 
-O tema claro é o padrão. `src/scripts/theme.ts` alterna as classes `t-light` e `t-dark` e guarda a escolha no `localStorage`, na chave `santo-theme`.
+O site inteiro usa um único tema. As cores são variáveis CSS definidas só em `src/styles/tokens.css`: `:root` tem o tema claro e `:root.t-dark`, o escuro. As outras folhas de estilo usam `var(--token)`, sem cor fixa para fundo, texto ou borda.
+
+- `src/components/ui/ThemeInit.astro` fica no `<head>` do `SiteLayout` e aplica a classe `t-dark` no `<html>` antes de a página ser pintada. Usa a escolha salva e, se não houver, o tema do sistema (`prefers-color-scheme`).
+- `src/components/ui/ThemeToggle.astro` é o botão, e `src/scripts/theme.ts` trata o clique: alterna a classe e guarda a escolha no `localStorage`, na chave `santoDevX-theme`.
 
 ## CI
 

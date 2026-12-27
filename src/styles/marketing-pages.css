@@ -1,17 +1,5 @@
 .marketing-page {
-  --mp-bg: #f3f3ef;
-  --mp-card: #fff;
-  --mp-ink: #1b201d;
-  --mp-muted: #53595a;
-  --mp-line: #d9dbd4;
-  --mp-green: #0e5c4c;
-  --mp-accent: #a8481f;
-  --acento: #a8481f;
-  --apoio: #53595a;
-  --texto: #1b201d;
   min-height: 100vh;
-  background: var(--mp-bg);
-  color: var(--mp-ink);
   font-family: "Public Sans", system-ui, sans-serif;
 }
 .marketing-page *,
@@ -31,7 +19,7 @@
   top: -5rem;
   left: 1rem;
   z-index: 10;
-  background: white;
+  background: var(--cartao);
   padding: 0.75rem 1rem;
 }
 .marketing-skip:focus {
@@ -44,11 +32,11 @@
   justify-content: space-between;
   gap: 1.25rem;
   padding: 0.75rem max(1.25rem, calc((100vw - 72rem) / 2));
-  border-bottom: 1px solid var(--mp-line);
+  border-bottom: 1px solid var(--linha);
 }
 .marketing-brand {
   display: block;
-  color: var(--mp-ink) !important;
+  color: var(--texto) !important;
   line-height: 0;
   text-decoration: none;
   white-space: nowrap;
@@ -60,7 +48,7 @@
   letter-spacing: -0.03em;
 }
 .marketing-brand .lg__d {
-  color: var(--mp-muted);
+  color: var(--apoio);
   font-weight: 500;
 }
 .marketing-brand .halo {
@@ -89,27 +77,32 @@
 }
 .marketing-header nav a:hover,
 .marketing-footer a:hover {
-  color: var(--mp-green);
+  color: var(--principal);
   text-decoration: underline;
   text-underline-offset: 0.2em;
 }
+.marketing-header__actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
 .marketing-contact {
-  color: var(--mp-green) !important;
+  color: var(--principal) !important;
   white-space: nowrap;
 }
 .marketing-hero {
   padding: clamp(4rem, 9vw, 8rem) 0 clamp(3rem, 7vw, 6rem);
-  border-bottom: 1px solid var(--mp-line);
+  border-bottom: 1px solid var(--linha);
 }
 .marketing-back {
-  color: var(--mp-muted) !important;
+  color: var(--apoio) !important;
   font-size: 0.9rem;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.25em;
 }
 .marketing-eyebrow {
   margin: 3rem 0 1rem;
-  color: var(--mp-green);
+  color: var(--principal);
   font-size: 0.76rem;
   font-weight: 700;
   letter-spacing: 0.14em;
@@ -127,7 +120,7 @@
 .marketing-intro {
   max-width: 46rem;
   margin: 1.5rem 0 0;
-  color: var(--mp-muted);
+  color: var(--apoio);
   font-size: clamp(1.1rem, 2.3vw, 1.35rem);
   line-height: 1.65;
   text-wrap: pretty;
@@ -146,16 +139,16 @@
   min-height: 3.25rem;
   padding: 0.8rem 1.25rem;
   border-radius: 0.35rem;
-  background: var(--mp-green);
-  color: #fff !important;
+  background: var(--principal);
+  color: var(--sobre) !important;
   font-weight: 650;
   text-decoration: none;
 }
 .marketing-button:hover {
-  background: #0a4a3d;
+  background: var(--principal-hover);
 }
 .marketing-text-link {
-  color: var(--mp-green) !important;
+  color: var(--principal) !important;
   font-weight: 650;
   text-underline-offset: 0.25em;
 }
@@ -164,7 +157,7 @@
 }
 .marketing-section {
   padding: 2rem 0 3.5rem;
-  border-bottom: 1px solid var(--mp-line);
+  border-bottom: 1px solid var(--linha);
 }
 .marketing-section h2 {
   max-width: 48rem;
@@ -178,7 +171,7 @@
 .marketing-section > p {
   max-width: 48rem;
   margin: 1.2rem 0 0;
-  color: var(--mp-muted);
+  color: var(--apoio);
   font-size: 1.05rem;
   line-height: 1.75;
 }
@@ -190,9 +183,9 @@
 }
 .marketing-card {
   padding: clamp(1.25rem, 3vw, 2rem);
-  border: 1px solid var(--mp-line);
+  border: 1px solid var(--linha);
   border-radius: 0.7rem;
-  background: var(--mp-card);
+  background: var(--cartao);
 }
 .marketing-card h3 {
   margin: 0;
@@ -203,7 +196,7 @@
 }
 .marketing-card p {
   margin: 0.75rem 0 0;
-  color: var(--mp-muted);
+  color: var(--apoio);
   line-height: 1.7;
 }
 .marketing-list {
@@ -217,7 +210,7 @@
 .marketing-list li {
   position: relative;
   padding-left: 1.5rem;
-  color: var(--mp-muted);
+  color: var(--apoio);
   line-height: 1.65;
 }
 .marketing-list li::before {
@@ -228,7 +221,7 @@
   width: 0.55rem;
   height: 0.55rem;
   border-radius: 50%;
-  background: var(--mp-green);
+  background: var(--principal);
 }
 .marketing-faq {
   max-width: 52rem;
@@ -236,7 +229,7 @@
 }
 .marketing-faq details {
   padding: 1.1rem 0;
-  border-bottom: 1px solid var(--mp-line);
+  border-bottom: 1px solid var(--linha);
 }
 .marketing-faq summary {
   cursor: pointer;
@@ -245,7 +238,7 @@
 }
 .marketing-faq p {
   margin: 0.75rem 0 0;
-  color: var(--mp-muted);
+  color: var(--apoio);
   line-height: 1.7;
 }
 .marketing-project-image {
@@ -253,22 +246,22 @@
   width: 100%;
   height: auto;
   margin: 2rem 0;
-  border: 1px solid var(--mp-line);
+  border: 1px solid var(--linha);
   border-radius: 0.75rem;
 }
 .marketing-status {
   display: inline-flex;
   margin: 1.25rem 0 0;
   padding: 0.45rem 0.7rem;
-  border: 1px solid var(--mp-green);
+  border: 1px solid var(--principal);
   border-radius: 99px;
-  color: var(--mp-green);
+  color: var(--principal);
   font-size: 0.8rem;
   font-weight: 700;
 }
 .marketing-footer {
   padding: 2rem 0;
-  border-top: 1px solid var(--mp-line);
+  border-top: 1px solid var(--linha);
 }
 .marketing-footer .marketing-wrap {
   display: flex;
@@ -279,11 +272,11 @@
 }
 .marketing-footer p {
   margin: 0;
-  color: var(--mp-muted);
+  color: var(--apoio);
   font-size: 0.9rem;
 }
 .marketing-footer > div > a:last-child {
-  color: var(--mp-green);
+  color: var(--principal);
   font-weight: 600;
 }
 @media (max-width: 760px) {
@@ -299,7 +292,7 @@
   .marketing-header nav a {
     white-space: nowrap;
   }
-  .marketing-contact {
+  .marketing-header__actions {
     margin-left: auto;
   }
   .marketing-grid {

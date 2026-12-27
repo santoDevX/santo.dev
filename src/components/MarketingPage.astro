@@ -1,6 +1,7 @@
 ---
 import { SITE, whatsappUrl } from "../data/site";
 import SiteLayout from "../layouts/SiteLayout.astro";
+import ThemeToggle from "./ui/ThemeToggle.astro";
 import "../styles/marketing-pages.css";
 
 interface Props {
@@ -44,13 +45,16 @@ const { title, description, eyebrow, heading, intro, schema } = Astro.props;
         <a href="/sistemas-sob-medida/">Sistemas</a>
         <a href="/#projetos">Projetos</a>
       </nav>
-      <a
-        class="marketing-contact"
-        href={whatsappUrl("Olá! Vim pelo site da santo.dev.")}
-        target="_blank"
-        rel="noopener noreferrer"
-        >Fale pelo WhatsApp <span aria-hidden="true">↗</span></a
-      >
+      <div class="marketing-header__actions">
+        <ThemeToggle />
+        <a
+          class="marketing-contact"
+          href={whatsappUrl("Olá! Vim pelo site da santo.dev.")}
+          target="_blank"
+          rel="noopener noreferrer"
+          >Fale pelo WhatsApp <span aria-hidden="true">↗</span></a
+        >
+      </div>
     </header>
     <main id="conteudo">
       <section class="marketing-hero">
