@@ -23,4 +23,9 @@ describe("home page scaffold", () => {
     expect(projects).toContain('id="projetos"');
     expect(layout).toContain("../styles/global.css");
   });
+
+  it("reads the structured data phone from the site contacts", () => {
+    const layout = readFileSync(layoutPath, "utf8");
+    expect(layout).toMatch(/telephone: `\+\$\{SITE\.phone\}`/);
+  });
 });

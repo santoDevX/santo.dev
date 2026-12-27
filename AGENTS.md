@@ -1,3 +1,9 @@
+## Mandatory after every code edit
+
+Run `pnpm check:fix` after every code edit, no exceptions, including edits made through shell commands. Fix whatever it reports as not auto-fixable before moving on. Never finish a task with it failing.
+
+In Claude Code, a hook in `.claude/settings.json` runs it after each `Edit` or `Write`. Edits made any other way, or by other agents, must run it manually.
+
 ## Development
 
 When starting the dev server, use background mode:
