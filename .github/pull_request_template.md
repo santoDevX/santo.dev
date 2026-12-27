@@ -7,7 +7,7 @@ Closes #<!-- número da issue, ou apague esta linha -->
 
 ## Descrição
 
-<!-- 1 a 3 frases: o que este PR faz, do ponto de vista de quem usa ou lê o código e o por quê (motivo da mudança). -->
+<!-- 1 a 3 frases: o que este PR faz, do ponto de vista de quem usa ou lê o código e o porquê (motivo da mudança). -->
 
 ## Como testar
 
@@ -22,7 +22,7 @@ Closes #<!-- número da issue, ou apague esta linha -->
 <!-- Marque o que se aplica. Nos itens "se aplicável", apague a linha se não for o caso. -->
 
 - [ ] Código segue as convenções do projeto
-- [ ] A mudança está coberta por testes (ou expliquei em Notas por quê não)
+- [ ] A mudança está coberta por testes (ou expliquei em Notas por que não)
 - [ ] Testado manualmente em larguras mobile e desktop, com navegação por teclado (mudanças de interface)
 - [ ] Prints de antes e depois anexados (mudanças visuais)
 - [ ] Documentação (`README.md`, `CLAUDE.md`, `docs/`) atualizada quando necessário
